@@ -4,11 +4,11 @@
   "branch": "rfb/r14-reconstrucao-autoral",
   "goal": "R14 — reconstrução autoral da Nexus7 a partir da v2 azul; preservar funcionalidades, validar e publicar somente após todos os gates.",
   "phase": "BLOCKED",
-  "slice": "S001-reference-recovery-and-media",
+  "slice": "S002-authorial-implemented-and-ci-verified",
   "baseline_sha": "e1d3865eae8e334eed4a2069043bd58d51d50d0d",
-  "last_commit_sha": "9c5d57ac5bbdcc62872cd5503dee4e4ce30911f8",
-  "last_verified_sha": null,
-  "revision": 3,
+  "last_commit_sha": "845d900ed7c04f8336245efb84533a4f30137395",
+  "last_verified_sha": "845d900ed7c04f8336245efb84533a4f30137395",
+  "revision": 4,
   "updated_at": "2026-12-17",
   "method": {
     "repository": "CristianoRFB/rfb-method-gpt",
@@ -65,21 +65,27 @@
     "Target inventory: 8 open issues, 0 open PRs before checkpoint.",
     "Exact v2 source archived in reference/v2; both blobs match Cloudflare SHA-256.",
     "Six real project reference captures versioned; InfoCursos refreshed at 1280x800 and 390x740, StatLab and Granja retained from v23.",
-    "Normative inventory and reading index with immutable SHA/blob refs preserved; no fabricated approval."
+    "Normative inventory and reading index with immutable SHA/blob refs preserved; no fabricated approval.",
+    "All six real public project captures refreshed 2026-12-17.",
+    "Authorial app reconstructed directly from exact v2, candidate staged and module parity verified.",
+    "Both exact push and PR workflow completed successfully after ARIA selector bug correction."
   ],
   "pending": [
-    "Complete ACT-2/CG1 full verified reading receipts and manual/automated preflight.",
-    "Revalidate StatLab and Granja current availability and captures; establish media rights evidence for refreshed project assets.",
-    "Implement R14 candidate; run all applicable functional/adversarial/regression/visual gates; merge and deploy only with evidence."
+    "Complete ACT/CG receipts, full catalog decision matrix, media rights and applicable compliance.",
+    "Complete AVT14/SC40/TV/VSC, lifecycle, typography/navigation/motion coverage and preserve/reconcile omitted FAQ and 3D carousel functions.",
+    "Merge and promote exact verified candidate only after every mandatory gate; verify official; remove temporary resources only when approved."
   ],
   "blockers": [
-    "ACT-2/CG1 reading receipts remain incomplete: not all full-reading coverage and order proven; compliance CLI NOT_RUN.",
-    "No new functional candidate or candidate QA/deploy; no promotion authorized by gates."
+    "ACT/CG full reading/compliance evidence remains incomplete.",
+    "Full release security, legal/media, visual and functional parity gates not complete; CI PASS does not certify all RFB gates."
   ],
-  "next_action": "Use recovered reference/v2 and reference/captures, reconcile activation-reading-index.json into full verifiable receipts before application edits. Do not repeat v2 recovery or InfoCursos capture.",
+  "next_action": "Do not recreate R14 or recapture unchanged public media. Start at exact tested candidate and complete missing gates with actual evidence; reconcile omitted legacy functions before promoting.",
   "evidence": [
     "Cloudflare historical version API include=modules: exact v2 hashes equal v23 current.mjs and logo-nexus7.mjs.",
-    "GitHub main SHA confirmed via commits API; branch created successfully."
+    "GitHub main SHA confirmed via commits API; branch created successfully.",
+    "https://github.com/Nexus7-DevStudio/nexus7-portifolio/actions/runs/50078051414",
+    "https://github.com/Nexus7-DevStudio/nexus7-portifolio/actions/runs/50078063793",
+    "Cloudflare v17 stage: 8/8 modules match GitHub commit; runtime marker and DOM verified."
   ],
   "history": [
     {
@@ -101,6 +107,25 @@
       "event": "REFERENCE_MEDIA_COMMITTED",
       "sha": "9c5d57ac5bbdcc62872cd5503dee4e4ce30911f8",
       "date": "2026-12-17"
+    },
+    {
+      "event": "AUTHORIAL_CANDIDATE_CI_VERIFIED",
+      "sha": "845d900ed7c04f8336245efb84533a4f30137395",
+      "stage": "77da2149-6f1f-4417-9b3b-813d10521a44",
+      "date": "2026-12-17"
     }
-  ]
+  ],
+  "candidate": {
+    "commit": "845d900ed7c04f8336245efb84533a4f30137395",
+    "entry": "worker/r14-authorial/entry.mjs",
+    "stageWorker": "nexus7-dev-studio-r05",
+    "version": 17,
+    "versionId": "77da2149-6f1f-4417-9b3b-813d10521a44",
+    "deploymentId": "141dfbfa-979c-414d-84bd-faad7e36755c",
+    "moduleParity": 8,
+    "ci": "https://github.com/Nexus7-DevStudio/nexus7-portifolio/actions/runs/50078051414",
+    "prci": "https://github.com/Nexus7-DevStudio/nexus7-portifolio/actions/runs/50078063793",
+    "pr": "https://github.com/Nexus7-DevStudio/nexus7-portifolio/pull/16",
+    "scope": "CI + runtime smoke only; not release certified"
+  }
 }

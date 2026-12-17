@@ -143,3 +143,16 @@ Canais comerciais oficiais devem ser vinculados aqui antes da divulgacao ampla d
 - E-mail comercial: `adicionar canal oficial`
 
 ## Portifolio https://nexus7-devstudio.github.io/nexus7-portifolio/
+
+
+## Worker Nexus7 — evolução R14 (candidato)
+
+A landing estática descrita acima é histórica e não representa automaticamente o código ativo na Cloudflare. O destino oficial é [nexus7-dev-studio.on7.workers.dev](https://nexus7-dev-studio.on7.workers.dev/). A reconstrução em `worker/r14-authorial/` importa a v2 recuperada e preserva a identidade azul e a logo. Estado: candidato em homologação, não publicado no oficial. O rascunho é local; contato abre o aplicativo de e-mail.
+
+Capturas públicas atualizadas em 17/12/2026 (direitos de mídia ainda pendentes de homologação):
+
+| InfoCursos | StatLab | Granja |
+|---|---|---|
+| ![InfoCursos](reference/captures/infocursos-desktop.webp) | ![StatLab](reference/captures/statlab-desktop.webp) | ![Granja](reference/captures/granja-desktop.webp) |
+
+[Manifesto das capturas](reference/captures/manifest.json) · [Proveniência v2](reference/v2/manifest.json) · [Status R14](docs/rfb/PROGRESS.md) · [Testes reais](https://github.com/Nexus7-DevStudio/nexus7-portifolio/actions/runs/50078051414)
