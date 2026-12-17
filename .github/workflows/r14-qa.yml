@@ -18,7 +18,7 @@ jobs:
       - uses: actions/checkout@d23441a48e516b6c34aea4fa41551a30e30af803
         with:
           persist-credentials: false
-      - run: node --version && node --test tests/r14-worker.test.mjs tests/r14-authorial.test.mjs tests/r15-commercial.test.mjs
+      - run: node --version && node --test tests/r14-worker.test.mjs tests/r14-authorial.test.mjs tests/r15-commercial.test.mjs tests/r16-motion.test.mjs
   browser-qa:
     runs-on: ubuntu-latest
     timeout-minutes: 12
@@ -32,3 +32,4 @@ jobs:
       - run: node tests/r14-authorial-browser.mjs
 
       - run: node tests/r15-regression-browser.mjs
+      - run: node tests/r16-regression-browser.mjs
