@@ -1,0 +1,88 @@
+{
+  "schema": 1,
+  "repo": "Nexus7-DevStudio/nexus7-portifolio",
+  "branch": "rfb/r14-reconstrucao-autoral",
+  "goal": "R14 — reconstrução autoral da Nexus7 a partir da v2 azul; preservar funcionalidades, validar e publicar somente após todos os gates.",
+  "phase": "BLOCKED",
+  "slice": "S001-activation-and-provenance",
+  "baseline_sha": "e1d3865eae8e334eed4a2069043bd58d51d50d0d",
+  "last_commit_sha": "e1d3865eae8e334eed4a2069043bd58d51d50d0d",
+  "last_verified_sha": null,
+  "revision": 1,
+  "updated_at": "2026-12-17",
+  "method": {
+    "repository": "CristianoRFB/rfb-method-gpt",
+    "sha": "6c879a6bc419f7b067db2d9488d90933d18d3cb6",
+    "candidates": [
+      {
+        "pr": 17,
+        "head": "6f7b3e6249bbac7a7c7d020d06bd076f4564f78c",
+        "state": "open/draft"
+      },
+      {
+        "pr": 21,
+        "head": "b32d0f5088f6b7b8f3ac661d7e6c7f9120d07d8f",
+        "state": "open/draft"
+      },
+      {
+        "pr": 22,
+        "head": "4fff8fcb2625b95e45b8e159899d383749c73149",
+        "state": "open/draft"
+      }
+    ]
+  },
+  "production": {
+    "worker": "nexus7-dev-studio",
+    "version": 23,
+    "versionId": "1583b5e8-cf0d-411f-baed-7e84163a2b12",
+    "deploymentId": "db819f2e-9139-4733-bc12-5466b0995152",
+    "percentage": 100,
+    "bindings": [],
+    "compatibility_date": "2026-12-03"
+  },
+  "artisticBaseline": {
+    "version": 2,
+    "id": "cae7eccc-41c2-40a1-ba60-29fef9c37e4c",
+    "modules": [
+      {
+        "name": "worker.mjs",
+        "bytes": 22341,
+        "sha256": "85bf5cf299f624013fd399f5d1e7f6728967ace295a821173b8b47dfc18372a1",
+        "activeEquivalent": "current.mjs"
+      },
+      {
+        "name": "logo-nexus7.mjs",
+        "bytes": 20431,
+        "sha256": "fd3cad7253ba5586059e1b4fde8ddfbba658546e5c24218d5950a3ea5a4d082e",
+        "activeEquivalent": "logo-nexus7.mjs"
+      }
+    ]
+  },
+  "completed": [
+    "GitHub organization access restored; work branch created.",
+    "Method main and three authorized draft heads verified.",
+    "Production deployment and runtime read; v2 module provenance verified from exact bytes.",
+    "Target inventory: 8 open issues, 0 open PRs before checkpoint."
+  ],
+  "pending": [
+    "Complete full mandatory method and candidate-document reading, ACT/CG receipt and preflight.",
+    "Recover and review source into isolated work branch; no secrets or private evidence in public repository.",
+    "Implement R14, update real screenshots, test and persist all gate evidence, review and promote exact candidate."
+  ],
+  "blockers": [
+    "ACT-2/CG1 incomplete: mandatory reading and candidate diffs not fully consumed; automated compliance gate NOT_RUN.",
+    "No new product candidate, QA or promotion in this session."
+  ],
+  "next_action": "Resume remaining immutable RFB reading queue and candidate PR #22 norms; complete preflight before editing application. Do not repeat v2 history investigation or GitHub authorization unless state changes.",
+  "evidence": [
+    "Cloudflare historical version API include=modules: exact v2 hashes equal v23 current.mjs and logo-nexus7.mjs.",
+    "GitHub main SHA confirmed via commits API; branch created successfully."
+  ],
+  "history": [
+    {
+      "event": "ACTIVATION_PARTIAL",
+      "status": "BLOCKED",
+      "date": "2026-12-17"
+    }
+  ]
+}
