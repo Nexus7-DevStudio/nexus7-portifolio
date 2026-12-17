@@ -2,13 +2,13 @@
   "schema": 1,
   "repo": "Nexus7-DevStudio/nexus7-portifolio",
   "branch": "rfb/r14-reconstrucao-autoral",
-  "goal": "R14 — reconstrução autoral da Nexus7 a partir da v2 azul; preservar funcionalidades, validar e publicar somente após todos os gates.",
-  "phase": "BLOCKED",
-  "slice": "S002-authorial-implemented-and-ci-verified",
+  "goal": "R15 — Nexus7 comercial autoral, referência Armelix, evolução incremental da R14",
+  "phase": "BEFORE_WRITE",
+  "slice": "R15-S01",
   "baseline_sha": "e1d3865eae8e334eed4a2069043bd58d51d50d0d",
   "last_commit_sha": "845d900ed7c04f8336245efb84533a4f30137395",
   "last_verified_sha": "845d900ed7c04f8336245efb84533a4f30137395",
-  "revision": 4,
+  "revision": 5,
   "updated_at": "2026-12-17",
   "method": {
     "repository": "CristianoRFB/rfb-method-gpt",
@@ -77,9 +77,10 @@
   ],
   "blockers": [
     "ACT/CG full reading/compliance evidence remains incomplete.",
-    "Full release security, legal/media, visual and functional parity gates not complete; CI PASS does not certify all RFB gates."
+    "Full release security, legal/media, visual and functional parity gates not complete; CI PASS does not certify all RFB gates.",
+    "R15: CLI de compliance e homologação integral ainda não executados; logos novas não anexadas; material de terceiros sem autorização não incorporado."
   ],
-  "next_action": "Do not recreate R14 or recapture unchanged public media. Start at exact tested candidate and complete missing gates with actual evidence; reconcile omitted legacy functions before promoting.",
+  "next_action": "Implementar seção comercial, timeline e FAQ como camada isolada; manter R14 e produção; testar no CI.",
   "evidence": [
     "Cloudflare historical version API include=modules: exact v2 hashes equal v23 current.mjs and logo-nexus7.mjs.",
     "GitHub main SHA confirmed via commits API; branch created successfully.",
@@ -113,6 +114,11 @@
       "sha": "845d900ed7c04f8336245efb84533a4f30137395",
       "stage": "77da2149-6f1f-4417-9b3b-813d10521a44",
       "date": "2026-12-17"
+    },
+    {
+      "event": "R15_BEFORE_WRITE",
+      "date": "2026-12-17",
+      "baseline": "f567af74dba1da2d8bacb139146392153ab69cad"
     }
   ],
   "candidate": {
