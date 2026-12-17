@@ -1,0 +1,5 @@
+# Cloudflare — R14 deployment
+
+Destino oficial: https://nexus7-dev-studio.on7.workers.dev/ (v23, 100%). Baseline v23 ID `1583b5e8-cf0d-411f-baed-7e84163a2b12`; deployment anterior `db819f2e-9139-4733-bc12-5466b0995152`; rollback histórico identificado, execução não necessária nesta rodada. Homologação preexistente r05: anterior `a82ac89d-c58e-4b10-ae7a-c724377378f6`; primeiro candidato `0501a482-f601-4954-9c35-30da6f78055a`; corrigido v17 `77da2149-6f1f-4417-9b3b-813d10521a44`, deployment `141dfbfa-979c-414d-84bd-faad7e36755c`. Hash/proveniência: recuperação v2 e paridade 8/8 módulos no candidato `845d900ed7c04f8336245efb84533a4f30137395`, comparados byte a byte em Cloudflare. Compatibilidade 2026-12-03, flags [], bindings []; nenhum recurso adicional ou mudança de plano solicitada. 
+
+Publicação: NÃO REALIZADA. PR #16 draft; CI aprovado no commit candidato, gates RFB completos ainda pendentes. Não excluir r05 preexistente nem alterar produção antes de aprovação e smoke do oficial. Cache antigo de R11 observado no primeiro acesso; consulta sem cache confirmou marker R14-AUTHORIAL e execução do JS. 

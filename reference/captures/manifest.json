@@ -1,0 +1,65 @@
+{
+  "status": "REFERENCE_MEDIA_NOT_RELEASE",
+  "items": [
+    {
+      "path": "reference/captures/infocursos-desktop.webp",
+      "gitBlob": "17a81cdd1b51b27546b0aa1c9b1e286d3f5cb8c7",
+      "source": "https://nevez06.github.io/infocursos/",
+      "kind": "REAL_CAPTURE",
+      "captured_at": "2026-12-17",
+      "viewport": "1280x800",
+      "privacy_review": "Public unauthenticated interface; no visible private account details in observed screenshot.",
+      "note": "Current public page; inspected pixels. Photo is embedded in source site; separate rights proof remains pending before new release."
+    },
+    {
+      "path": "reference/captures/infocursos-mobile.webp",
+      "gitBlob": "091b66f1ff1dd60df08395cad07f8a2449d81a91",
+      "source": "https://nevez06.github.io/infocursos/",
+      "kind": "REAL_CAPTURE",
+      "captured_at": "2026-12-17",
+      "viewport": "390x740",
+      "privacy_review": "Public unauthenticated interface; no visible private account details in observed screenshot.",
+      "note": "Current public page; inspected pixels. Photo is embedded in source site; separate rights proof remains pending before new release."
+    },
+    {
+      "path": "reference/captures/statlab-mobile.webp",
+      "gitBlob": "f7c8fc6fa09fd90be9aa92bfc16137edd8f366ce",
+      "source": "https://77-statlab-estatistica.on7.workers.dev/",
+      "kind": "REAL_CAPTURE",
+      "captured_at": "2026-12-17",
+      "viewport": "390x740",
+      "privacy_review": "Public unauthenticated interface; no visible private account details in observed screenshot.",
+      "note": "Fresh public unauthenticated screenshot, inspected; no private data observed. Media rights beyond project ownership not independently certified."
+    },
+    {
+      "path": "reference/captures/statlab-desktop.webp",
+      "gitBlob": "763771f46ea1f83ab87620d83c6c2fd0605c1f60",
+      "source": "https://77-statlab-estatistica.on7.workers.dev/",
+      "kind": "REAL_CAPTURE",
+      "captured_at": "2026-12-17",
+      "viewport": "1280x800",
+      "privacy_review": "Public unauthenticated interface; no visible private account details in observed screenshot.",
+      "note": "Fresh public unauthenticated screenshot, inspected; no private data observed. Media rights beyond project ownership not independently certified."
+    },
+    {
+      "path": "reference/captures/granja-mobile.webp",
+      "gitBlob": "2f551a9cf5aace82b87f0657774ca4df69e295a1",
+      "source": "https://nevez06.github.io/Granja/",
+      "kind": "REAL_CAPTURE",
+      "captured_at": "2026-12-17",
+      "viewport": "390x740",
+      "privacy_review": "Public unauthenticated interface; no visible private account details in observed screenshot.",
+      "note": "Fresh public unauthenticated screenshot, inspected; no private data observed. Media rights beyond project ownership not independently certified."
+    },
+    {
+      "path": "reference/captures/granja-desktop.webp",
+      "gitBlob": "d6a68442f92a27874447936995b73f17e0c2762d",
+      "source": "https://nevez06.github.io/Granja/",
+      "kind": "REAL_CAPTURE",
+      "captured_at": "2026-12-17",
+      "viewport": "1280x800",
+      "privacy_review": "Public unauthenticated interface; no visible private account details in observed screenshot.",
+      "note": "Fresh public unauthenticated screenshot, inspected; no private data observed. Media rights beyond project ownership not independently certified."
+    }
+  ]
+}

@@ -1,0 +1,8 @@
+# R16 — movimento narrativo e galeria espacial
+Baseline R15 v19, code ae6143c5f177ad39ce06fd611db15d92738ff3c2; method main 6c879a6bc419f7b067db2d9488d90933d18d3cb6. Reuse current-session readings where identical; full ACT receipt/CG CLI not asserted. Candidate repertory from previous round remains noncanonical.
+Three directions: full dark cinematic redesign (reject: identity drift), WebGL carousel (reject: weight/touch/keyboard), editorial blue with spatial project index and narrative timeline (selected). Preserve logo, typography, assets, four services, projects, FAQ, CTA and brief.
+- Specular-style CTA via native CSS, stable hitbox. Spotlight via CSS pseudo layer, no pointer RAF. No external library or new runtime dependency.
+- Circular Carousel-inspired spatial gallery: real captures reused, discrete selection, arrow keys, hover, links to real cases, native mobile snap, no autoplay. Reset hidden-case filters on explicit deep-link click only. This is a native adaptation, not original React component.
+- Timeline: stage spotlight and progress SVG, hover/focus/click update, viewport scroll updates in relevant region, explicit disclosure remains native. No auto-opening on scroll, avoids layout movement. Reduced motion turns off transitions; content visible without JS.
+- New privacy microcopy states local briefing and preference, not a legal policy. Media provenance still blocked, no new image or claim. No payment, auth, API, persistence or external tracking added.
+- Regression: same R15 flows + R16 tests; review screenshot before/after per surface and motion traces still required. No promotion on missing gates.

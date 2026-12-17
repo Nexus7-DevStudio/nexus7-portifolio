@@ -1,0 +1,1482 @@
+{
+  "methodSha": "6c879a6bc419f7b067db2d9488d90933d18d3cb6",
+  "targetSha": "11af7cac738a22fd082790c88015fbe8a7d18ba2",
+  "activation": {
+    "request": "Executar 01_NEXUS7_RFB_CHAT_NORMAL.txt integralmente",
+    "objective": "Reconstruir a vitrine Nexus7 com base artística v2 azul, preservar funções e promover somente candidato homologado.",
+    "target": "Nexus7-DevStudio/nexus7-portifolio",
+    "methodRef": "6c879a6bc419f7b067db2d9488d90933d18d3cb6",
+    "scope": [
+      "github",
+      "implementation",
+      "ui",
+      "commercial",
+      "evolve",
+      "portfolio",
+      "audit",
+      "integrations",
+      "cloudflare",
+      "alternatives"
+    ],
+    "scopeEvidence": "TXT seções 00–12; produção v23 Worker stateless; referência v2; PR #16.",
+    "targetContextEvidence": [
+      "README, serviços, arquitetura, posicionamento, árvore e checkpoint do alvo consultados.",
+      "Módulos históricos v2 arquivados sem modificar runtime.",
+      "Rotas e lógica v23 consultadas, screenshots reais históricos inspecionados.",
+      "A ordem completa de primeira leitura e o recibo integral ainda não foram demonstrados; discoveryComplete não pode ser true."
+    ],
+    "discoveryComplete": false,
+    "entryOrder": [
+      "AGENTS.md",
+      "compliance/BOOTSTRAP.md",
+      "compliance/catalog.json",
+      "compliance/README.md"
+    ],
+    "readOrder": [
+      "AGENTS.md",
+      "compliance/BOOTSTRAP.md",
+      "compliance/catalog.json",
+      "compliance/README.md",
+      "docs/CONTEXT.md",
+      "checkpoint/README.md",
+      "checkpoint/RESUME.md",
+      "checkpoint/WHEN-TO-SAVE.md",
+      "anti-loop/STOP-RULES.md",
+      "anti-loop/TEST-BUDGET.md",
+      "qa/TRIPLE-VERIFICATION.md",
+      "github/README.md",
+      "github/TRIAGE.md",
+      "github/CLOSURE-GATES.md",
+      "skills/github-governance/SKILL.md",
+      "skills/orchestrator/SKILL.md",
+      "skills/checkpoint/SKILL.md",
+      "orchestrator/SESSION-ORCHESTRATOR.md",
+      "METHOD.md",
+      "README.md",
+      "stack.md",
+      "docs/AGENT-MANUAL.md",
+      "docs/CHAT-NORMAL.md",
+      "docs/SECURITY.md",
+      "docs/QUALITY.md",
+      "docs/INTEGRATION-MAP.md",
+      "anti-loop/README.md",
+      "anti-loop/REGRESSION-LEDGER.md",
+      "antivibecoding/README.md",
+      "antivibecoding/PROTOCOLS.md",
+      "antivibecoding/GATES.md",
+      "antivibecoding/RESEARCH-CADENCE.md",
+      "antivibecoding/THREAT-MODEL.md",
+      "antivibecoding/AUDIT-TEMPLATE.md",
+      "antivibecoding/SOURCES.md",
+      "antivibecoding/SECURITY-TESTS-14.md",
+      "anti-preguica/README.md",
+      "anti-preguica/RESEARCH.md",
+      "proatividade/README.md",
+      "proatividade/RESEARCH.md",
+      "demos/COMMERCIAL-PARITY.md",
+      "criatividade/README.md",
+      "criatividade/RESEARCH.md",
+      "beyond/README.md",
+      "beyond/MEDIA-SVG.md",
+      "beyond/RESEARCH.md",
+      "anti-ai/README.md",
+      "anti-ai/GATES.md",
+      "anti-ai/ANTI-PATTERNS.md",
+      "skills/anti-ai/SKILL.md",
+      "anti-ai/REVIEW-TEMPLATE.md",
+      "qa/README.md",
+      "qa/TEST-CATALOG.md",
+      "qa/ORGANIZATION.md",
+      "qa/RUNBOOK.md",
+      "qa/EVIDENCE.md",
+      "qa/EXECUTORS.md",
+      "qa/VISUAL-QA.md",
+      "qa/VISUAL-SELF-CORRECTION.md",
+      "skills/design/SKILL.md",
+      "docs/DESIGN-QUALITY.md",
+      "brand/README.md",
+      "brand/assinatura-rfb.svg",
+      "skills/development/SKILL.md",
+      "skills/audit/SKILL.md",
+      "skills/integrations/SKILL.md",
+      "skills/api-contracts/SKILL.md",
+      "skills/alternatives/SKILL.md",
+      "alternatives/README.md",
+      "skills/cloudflare-integration/SKILL.md",
+      "lifecycle/README.md",
+      "lifecycle/catalog.json",
+      "lifecycle/RFB-INTEGRATION.md",
+      "portfolio/README-PROTOCOL.md",
+      "portfolio/README.md",
+      "portfolio/INDICE-14-PROJETOS.md",
+      "portfolio/STATE.json",
+      "commercial/README.md",
+      "docs/COMMERCIAL-DEMO-AND-EVOLVE.md"
+    ]
+  },
+  "modules": [
+    {
+      "id": "CORE",
+      "applicable": true,
+      "reason": "Global",
+      "reads": [
+        {
+          "path": "AGENTS.md",
+          "blobSha": "e4870c2a8281938fef41b566f38eb0105d0e884c",
+          "methodSha": "6c879a6bc419f7b067db2d9488d90933d18d3cb6",
+          "full": false,
+          "evidence": "https://github.com/CristianoRFB/rfb-method-gpt/blob/6c879a6bc419f7b067db2d9488d90933d18d3cb6/AGENTS.md",
+          "summary": "Ativar antes de planejar/editar; escopo, segurança, autorização, recibos e gates obrigatórios; continuidade com checkpoint."
+        },
+        {
+          "path": "METHOD.md",
+          "blobSha": "f9a7d5769e1cc7ee7bdd54094432786b01344573",
+          "methodSha": "6c879a6bc419f7b067db2d9488d90933d18d3cb6",
+          "full": false,
+          "evidence": "https://github.com/CristianoRFB/rfb-method-gpt/blob/6c879a6bc419f7b067db2d9488d90933d18d3cb6/METHOD.md",
+          "summary": "Separar descoberta, execução, auditoria, correção e entrega; verificar resultados concretos."
+        },
+        {
+          "path": "README.md",
+          "blobSha": "77db50ee17c9a8c518742535b611a8210f09abb3",
+          "methodSha": "6c879a6bc419f7b067db2d9488d90933d18d3cb6",
+          "full": false,
+          "evidence": "https://github.com/CristianoRFB/rfb-method-gpt/blob/6c879a6bc419f7b067db2d9488d90933d18d3cb6/README.md",
+          "summary": "Método é protocolo verificável, não uma implantação ou certificação automática."
+        },
+        {
+          "path": "stack.md",
+          "blobSha": "d4afca4b95e365d2b60c2dd6cdcc0bdb5694da0a",
+          "methodSha": "6c879a6bc419f7b067db2d9488d90933d18d3cb6",
+          "full": false,
+          "evidence": "https://github.com/CristianoRFB/rfb-method-gpt/blob/6c879a6bc419f7b067db2d9488d90933d18d3cb6/stack.md",
+          "summary": "R$0 recorrente, preservar stack existente e controlar dependências/ambientes."
+        },
+        {
+          "path": "docs/AGENT-MANUAL.md",
+          "blobSha": "c2539de5ffc68f0dc45964bc920022b8f3c19526",
+          "methodSha": "6c879a6bc419f7b067db2d9488d90933d18d3cb6",
+          "full": false,
+          "evidence": "https://github.com/CristianoRFB/rfb-method-gpt/blob/6c879a6bc419f7b067db2d9488d90933d18d3cb6/docs/AGENT-MANUAL.md",
+          "summary": "Papéis internos sequenciais, não inventar executores ou revisão externa."
+        },
+        {
+          "path": "docs/CHAT-NORMAL.md",
+          "blobSha": "7d4bcd28c53a075782463c972aa5c2589c360112",
+          "methodSha": "6c879a6bc419f7b067db2d9488d90933d18d3cb6",
+          "full": false,
+          "evidence": "https://github.com/CristianoRFB/rfb-method-gpt/blob/6c879a6bc419f7b067db2d9488d90933d18d3cb6/docs/CHAT-NORMAL.md",
+          "summary": "MCPs reais, checkpoints verificáveis e limites explícitos de execução."
+        },
+        {
+          "path": "docs/SECURITY.md",
+          "blobSha": "c6c8adbac6d21e2bb362a39def922a6aeda514b9",
+          "methodSha": "6c879a6bc419f7b067db2d9488d90933d18d3cb6",
+          "full": false,
+          "evidence": "https://github.com/CristianoRFB/rfb-method-gpt/blob/6c879a6bc419f7b067db2d9488d90933d18d3cb6/docs/SECURITY.md",
+          "summary": "T0 leitura, T1 branch, T2 aprovação específica, T3 bloquear; privacidade, secrets e QA isolado."
+        },
+        {
+          "path": "docs/CONTEXT.md",
+          "blobSha": "5740fd8005ed5ed244f420e1484efa96dd21da9f",
+          "methodSha": "6c879a6bc419f7b067db2d9488d90933d18d3cb6",
+          "full": false,
+          "evidence": "https://github.com/CristianoRFB/rfb-method-gpt/blob/6c879a6bc419f7b067db2d9488d90933d18d3cb6/docs/CONTEXT.md",
+          "summary": "Revalidar SHA, contexto, escopo e evidência de leitura antes de reaproveitar."
+        },
+        {
+          "path": "docs/QUALITY.md",
+          "blobSha": "55adb77ed7a39eb5338be6c91ac3df43d4eb9764",
+          "methodSha": "6c879a6bc419f7b067db2d9488d90933d18d3cb6",
+          "full": false,
+          "evidence": "https://github.com/CristianoRFB/rfb-method-gpt/blob/6c879a6bc419f7b067db2d9488d90933d18d3cb6/docs/QUALITY.md",
+          "summary": "Critérios de aceite, revisão e evidências antes de concluir."
+        },
+        {
+          "path": "docs/INTEGRATION-MAP.md",
+          "blobSha": "96cd158096bd0dd652e392b2cb3f2b8a51e92c05",
+          "methodSha": "6c879a6bc419f7b067db2d9488d90933d18d3cb6",
+          "full": false,
+          "evidence": "https://github.com/CristianoRFB/rfb-method-gpt/blob/6c879a6bc419f7b067db2d9488d90933d18d3cb6/docs/INTEGRATION-MAP.md",
+          "summary": "Roteamento de módulos por escopo e dependências dos gates."
+        }
+      ],
+      "gates": [
+        {
+          "id": "objective",
+          "status": "NOT_RUN",
+          "reason": "Sem evidência de execução integral; leitura e hashes não comprovam aprovação."
+        },
+        {
+          "id": "scope",
+          "status": "NOT_RUN",
+          "reason": "Sem evidência de execução integral; leitura e hashes não comprovam aprovação."
+        },
+        {
+          "id": "safety",
+          "status": "NOT_RUN",
+          "reason": "Sem evidência de execução integral; leitura e hashes não comprovam aprovação."
+        }
+      ]
+    },
+    {
+      "id": "GITHUB",
+      "applicable": true,
+      "reason": "Escopo R14: produto existente, interface, segurança, GitHub, portfólio, contratos HTTP e release Cloudflare.",
+      "reads": [
+        {
+          "path": "github/README.md",
+          "blobSha": "e0d964870b2282a666efd001c85bddbe48904589",
+          "methodSha": "6c879a6bc419f7b067db2d9488d90933d18d3cb6",
+          "full": false,
+          "evidence": "https://github.com/CristianoRFB/rfb-method-gpt/blob/6c879a6bc419f7b067db2d9488d90933d18d3cb6/github/README.md",
+          "summary": "Triagem viva e PR rastreável, sem fechar trabalho não comprovado."
+        },
+        {
+          "path": "github/TRIAGE.md",
+          "blobSha": "d6f9dba0e73b43c2721a0ed16bb6bc6de614acd3",
+          "methodSha": "6c879a6bc419f7b067db2d9488d90933d18d3cb6",
+          "full": false,
+          "evidence": "https://github.com/CristianoRFB/rfb-method-gpt/blob/6c879a6bc419f7b067db2d9488d90933d18d3cb6/github/TRIAGE.md",
+          "summary": "Classificar issues e PRs por relevância, duplicata, evidência e bloqueio."
+        },
+        {
+          "path": "github/CLOSURE-GATES.md",
+          "blobSha": "bdd2799b83a86148330b9a402b60c7eaa8ab6c77",
+          "methodSha": "6c879a6bc419f7b067db2d9488d90933d18d3cb6",
+          "full": false,
+          "evidence": "https://github.com/CristianoRFB/rfb-method-gpt/blob/6c879a6bc419f7b067db2d9488d90933d18d3cb6/github/CLOSURE-GATES.md",
+          "summary": "Fechar ou integrar somente com provas e critérios de aceite satisfeitos."
+        },
+        {
+          "path": "skills/github-governance/SKILL.md",
+          "blobSha": "4cb921d4bf6f9d762fe568be5250b62fc7828b8e",
+          "methodSha": "6c879a6bc419f7b067db2d9488d90933d18d3cb6",
+          "full": false,
+          "evidence": "https://github.com/CristianoRFB/rfb-method-gpt/blob/6c879a6bc419f7b067db2d9488d90933d18d3cb6/skills/github-governance/SKILL.md",
+          "summary": "Conferir branch, SHA, PR, issues e histórico, registrar provas."
+        }
+      ],
+      "gates": [
+        {
+          "id": "intake",
+          "status": "NOT_RUN",
+          "reason": "Sem evidência de execução integral; leitura e hashes não comprovam aprovação."
+        },
+        {
+          "id": "reconcile",
+          "status": "NOT_RUN",
+          "reason": "Sem evidência de execução integral; leitura e hashes não comprovam aprovação."
+        }
+      ]
+    },
+    {
+      "id": "ORCHESTRATOR",
+      "applicable": true,
+      "reason": "Global",
+      "reads": [
+        {
+          "path": "orchestrator/SESSION-ORCHESTRATOR.md",
+          "blobSha": "2dcf1301854b8235906801db459be4e2f2a81682",
+          "methodSha": "6c879a6bc419f7b067db2d9488d90933d18d3cb6",
+          "full": false,
+          "evidence": "https://github.com/CristianoRFB/rfb-method-gpt/blob/6c879a6bc419f7b067db2d9488d90933d18d3cb6/orchestrator/SESSION-ORCHESTRATOR.md",
+          "summary": "Retomar checkpoint, reconciliar estado remoto e executar fatias reais."
+        },
+        {
+          "path": "checkpoint/README.md",
+          "blobSha": "4aebbefd3260687bf5cdc76baf32d0bf73e9e50b",
+          "methodSha": "6c879a6bc419f7b067db2d9488d90933d18d3cb6",
+          "full": false,
+          "evidence": "https://github.com/CristianoRFB/rfb-method-gpt/blob/6c879a6bc419f7b067db2d9488d90933d18d3cb6/checkpoint/README.md",
+          "summary": "Preservar continuidade com estado versionado, sem segredos."
+        },
+        {
+          "path": "checkpoint/RESUME.md",
+          "blobSha": "16fb0a787d21114a216870cbb196e2136a888eb9",
+          "methodSha": "6c879a6bc419f7b067db2d9488d90933d18d3cb6",
+          "full": false,
+          "evidence": "https://github.com/CristianoRFB/rfb-method-gpt/blob/6c879a6bc419f7b067db2d9488d90933d18d3cb6/checkpoint/RESUME.md",
+          "summary": "Confirmar HEAD e baseline, não refazer investigação sem mudança."
+        },
+        {
+          "path": "checkpoint/WHEN-TO-SAVE.md",
+          "blobSha": "11e2e243685e71f4f3ceefb02d36e19f0a7d877f",
+          "methodSha": "6c879a6bc419f7b067db2d9488d90933d18d3cb6",
+          "full": false,
+          "evidence": "https://github.com/CristianoRFB/rfb-method-gpt/blob/6c879a6bc419f7b067db2d9488d90933d18d3cb6/checkpoint/WHEN-TO-SAVE.md",
+          "summary": "Persistir evidência após ação material e antes de interrupção."
+        },
+        {
+          "path": "skills/orchestrator/SKILL.md",
+          "blobSha": "157c12ed2ec2c3083d8840d3530b89755c9bacf0",
+          "methodSha": "6c879a6bc419f7b067db2d9488d90933d18d3cb6",
+          "full": false,
+          "evidence": "https://github.com/CristianoRFB/rfb-method-gpt/blob/6c879a6bc419f7b067db2d9488d90933d18d3cb6/skills/orchestrator/SKILL.md",
+          "summary": "Coordenar idealista, arquiteto, executor e auditor como papéis internos."
+        },
+        {
+          "path": "skills/checkpoint/SKILL.md",
+          "blobSha": "1c72b77703caa9a20862f214ab8a3b99b49d9c1e",
+          "methodSha": "6c879a6bc419f7b067db2d9488d90933d18d3cb6",
+          "full": false,
+          "evidence": "https://github.com/CristianoRFB/rfb-method-gpt/blob/6c879a6bc419f7b067db2d9488d90933d18d3cb6/skills/checkpoint/SKILL.md",
+          "summary": "Registrar concluído, pendências, hashes e próxima ação comprovável."
+        }
+      ],
+      "gates": [
+        {
+          "id": "baseline",
+          "status": "NOT_RUN",
+          "reason": "Sem evidência de execução integral; leitura e hashes não comprovam aprovação."
+        },
+        {
+          "id": "checkpoint",
+          "status": "NOT_RUN",
+          "reason": "Sem evidência de execução integral; leitura e hashes não comprovam aprovação."
+        }
+      ]
+    },
+    {
+      "id": "ANTI_LOOP",
+      "applicable": true,
+      "reason": "Global",
+      "reads": [
+        {
+          "path": "anti-loop/README.md",
+          "blobSha": "0dd9ee1a05f99c4728b6e8b8cacbfe18a556ecc7",
+          "methodSha": "6c879a6bc419f7b067db2d9488d90933d18d3cb6",
+          "full": false,
+          "evidence": "https://github.com/CristianoRFB/rfb-method-gpt/blob/6c879a6bc419f7b067db2d9488d90933d18d3cb6/anti-loop/README.md",
+          "summary": "Limitar iterações improdutivas e diagnosticar antes de retentar."
+        },
+        {
+          "path": "anti-loop/STOP-RULES.md",
+          "blobSha": "8edf1e9d4fb33bd8ebea22995c7c8bf700a048e0",
+          "methodSha": "6c879a6bc419f7b067db2d9488d90933d18d3cb6",
+          "full": false,
+          "evidence": "https://github.com/CristianoRFB/rfb-method-gpt/blob/6c879a6bc419f7b067db2d9488d90933d18d3cb6/anti-loop/STOP-RULES.md",
+          "summary": "Parar diante de bloqueio real, risco ou repetição sem nova evidência."
+        },
+        {
+          "path": "anti-loop/TEST-BUDGET.md",
+          "blobSha": "6ec609a9d6b21e888a4d798bc2cfea311cd90905",
+          "methodSha": "6c879a6bc419f7b067db2d9488d90933d18d3cb6",
+          "full": false,
+          "evidence": "https://github.com/CristianoRFB/rfb-method-gpt/blob/6c879a6bc419f7b067db2d9488d90933d18d3cb6/anti-loop/TEST-BUDGET.md",
+          "summary": "Usar testes direcionados e reteste proporcional a risco."
+        },
+        {
+          "path": "anti-loop/REGRESSION-LEDGER.md",
+          "blobSha": "55b9034b208c176b27a907cb42ef335f060a5696",
+          "methodSha": "6c879a6bc419f7b067db2d9488d90933d18d3cb6",
+          "full": false,
+          "evidence": "https://github.com/CristianoRFB/rfb-method-gpt/blob/6c879a6bc419f7b067db2d9488d90933d18d3cb6/anti-loop/REGRESSION-LEDGER.md",
+          "summary": "Rastrear regressões e causas, não remover testes para passar."
+        }
+      ],
+      "gates": [
+        {
+          "id": "stop_budget",
+          "status": "NOT_RUN",
+          "reason": "Sem evidência de execução integral; leitura e hashes não comprovam aprovação."
+        }
+      ]
+    },
+    {
+      "id": "ANTI_VIBE",
+      "applicable": true,
+      "reason": "Global",
+      "reads": [
+        {
+          "path": "antivibecoding/README.md",
+          "blobSha": "91097e7aef4568df2c6891449dc0becb9678e8e1",
+          "methodSha": "6c879a6bc419f7b067db2d9488d90933d18d3cb6",
+          "full": false,
+          "evidence": "https://github.com/CristianoRFB/rfb-method-gpt/blob/6c879a6bc419f7b067db2d9488d90933d18d3cb6/antivibecoding/README.md",
+          "summary": "Engenharia, segurança e testes reais; sem vibe coding sem prova."
+        },
+        {
+          "path": "antivibecoding/PROTOCOLS.md",
+          "blobSha": "470152110e53dafb61344e2ba657f43a69373ae6",
+          "methodSha": "6c879a6bc419f7b067db2d9488d90933d18d3cb6",
+          "full": false,
+          "evidence": "https://github.com/CristianoRFB/rfb-method-gpt/blob/6c879a6bc419f7b067db2d9488d90933d18d3cb6/antivibecoding/PROTOCOLS.md",
+          "summary": "Inventário, hipóteses, threat model, implementação e auditoria."
+        },
+        {
+          "path": "antivibecoding/GATES.md",
+          "blobSha": "ebd70ff670e0498a5c6e7391f63be0812bd0cb27",
+          "methodSha": "6c879a6bc419f7b067db2d9488d90933d18d3cb6",
+          "full": false,
+          "evidence": "https://github.com/CristianoRFB/rfb-method-gpt/blob/6c879a6bc419f7b067db2d9488d90933d18d3cb6/antivibecoding/GATES.md",
+          "summary": "Gate de risco, verificação e segurança não substituído por revisão estética."
+        },
+        {
+          "path": "antivibecoding/RESEARCH-CADENCE.md",
+          "blobSha": "e4945e10872a7e876da108f19fc622cb83af4ead",
+          "methodSha": "6c879a6bc419f7b067db2d9488d90933d18d3cb6",
+          "full": false,
+          "evidence": "https://github.com/CristianoRFB/rfb-method-gpt/blob/6c879a6bc419f7b067db2d9488d90933d18d3cb6/antivibecoding/RESEARCH-CADENCE.md",
+          "summary": "Atualizar documentação e pesquisa técnica quando risco ou contexto muda."
+        },
+        {
+          "path": "antivibecoding/THREAT-MODEL.md",
+          "blobSha": "acfe8c2c66e963b697d7e2f48859730f0e08e7dd",
+          "methodSha": "6c879a6bc419f7b067db2d9488d90933d18d3cb6",
+          "full": false,
+          "evidence": "https://github.com/CristianoRFB/rfb-method-gpt/blob/6c879a6bc419f7b067db2d9488d90933d18d3cb6/antivibecoding/THREAT-MODEL.md",
+          "summary": "Mapear ativos, atores, superfícies, riscos e controles."
+        },
+        {
+          "path": "antivibecoding/AUDIT-TEMPLATE.md",
+          "blobSha": "6542ae4b8b06b17daa335a9d6f03a3a55f873083",
+          "methodSha": "6c879a6bc419f7b067db2d9488d90933d18d3cb6",
+          "full": false,
+          "evidence": "https://github.com/CristianoRFB/rfb-method-gpt/blob/6c879a6bc419f7b067db2d9488d90933d18d3cb6/antivibecoding/AUDIT-TEMPLATE.md",
+          "summary": "Registrar achados, evidência, severidade, correção e reteste."
+        },
+        {
+          "path": "antivibecoding/SOURCES.md",
+          "blobSha": "86de068885951b5064dcc582a5aeca9a2fba3b74",
+          "methodSha": "6c879a6bc419f7b067db2d9488d90933d18d3cb6",
+          "full": false,
+          "evidence": "https://github.com/CristianoRFB/rfb-method-gpt/blob/6c879a6bc419f7b067db2d9488d90933d18d3cb6/antivibecoding/SOURCES.md",
+          "summary": "Preferir fontes técnicas oficiais e rastreáveis."
+        },
+        {
+          "path": "antivibecoding/SECURITY-TESTS-14.md",
+          "blobSha": "86b4e8706d9f2d409570ee9529c03216b3f39dbe",
+          "methodSha": "6c879a6bc419f7b067db2d9488d90933d18d3cb6",
+          "full": false,
+          "evidence": "https://github.com/CristianoRFB/rfb-method-gpt/blob/6c879a6bc419f7b067db2d9488d90933d18d3cb6/antivibecoding/SECURITY-TESTS-14.md",
+          "summary": "Inventariar 14 famílias; positivos, negativos e regressão em ambiente isolado; ausência de teste não é N/A."
+        }
+      ],
+      "gates": [
+        {
+          "id": "risk",
+          "status": "NOT_RUN",
+          "reason": "Sem evidência de execução integral; leitura e hashes não comprovam aprovação."
+        },
+        {
+          "id": "verification",
+          "status": "NOT_RUN",
+          "reason": "Sem evidência de execução integral; leitura e hashes não comprovam aprovação."
+        },
+        {
+          "id": "avt14",
+          "status": "NOT_RUN",
+          "reason": "Sem evidência de execução integral; leitura e hashes não comprovam aprovação."
+        }
+      ]
+    },
+    {
+      "id": "AP",
+      "applicable": true,
+      "reason": "Global",
+      "reads": [
+        {
+          "path": "anti-preguica/README.md",
+          "blobSha": "ac7e8865b352fbfe1e7ebbf83275467473d85445",
+          "methodSha": "6c879a6bc419f7b067db2d9488d90933d18d3cb6",
+          "full": false,
+          "evidence": "https://github.com/CristianoRFB/rfb-method-gpt/blob/6c879a6bc419f7b067db2d9488d90933d18d3cb6/anti-preguica/README.md",
+          "summary": "Cobrir trabalho real e evitar transferir execução autorizada ao usuário."
+        },
+        {
+          "path": "anti-preguica/RESEARCH.md",
+          "blobSha": "bc6efc08c4c0e2e5cf3af3580be27d5a44a13e7e",
+          "methodSha": "6c879a6bc419f7b067db2d9488d90933d18d3cb6",
+          "full": false,
+          "evidence": "https://github.com/CristianoRFB/rfb-method-gpt/blob/6c879a6bc419f7b067db2d9488d90933d18d3cb6/anti-preguica/RESEARCH.md",
+          "summary": "Pesquisa proporcional e verificável, sem afirmar leitura por título."
+        }
+      ],
+      "gates": [
+        {
+          "id": "AP-G0",
+          "status": "NOT_RUN",
+          "reason": "Sem evidência de execução integral; leitura e hashes não comprovam aprovação."
+        },
+        {
+          "id": "AP-G1",
+          "status": "NOT_RUN",
+          "reason": "Sem evidência de execução integral; leitura e hashes não comprovam aprovação."
+        },
+        {
+          "id": "AP-G2",
+          "status": "NOT_RUN",
+          "reason": "Sem evidência de execução integral; leitura e hashes não comprovam aprovação."
+        }
+      ]
+    },
+    {
+      "id": "PRV",
+      "applicable": true,
+      "reason": "Global",
+      "reads": [
+        {
+          "path": "proatividade/README.md",
+          "blobSha": "b53306457b2bd432f4aafaa945eb88d13ba90243",
+          "methodSha": "6c879a6bc419f7b067db2d9488d90933d18d3cb6",
+          "full": false,
+          "evidence": "https://github.com/CristianoRFB/rfb-method-gpt/blob/6c879a6bc419f7b067db2d9488d90933d18d3cb6/proatividade/README.md",
+          "summary": "Executar ações gratuitas reversíveis autorizadas, sem pedir confirmações repetidas."
+        },
+        {
+          "path": "proatividade/RESEARCH.md",
+          "blobSha": "8a93709027467ca6c560c55f546a1f2b3c633586",
+          "methodSha": "6c879a6bc419f7b067db2d9488d90933d18d3cb6",
+          "full": false,
+          "evidence": "https://github.com/CristianoRFB/rfb-method-gpt/blob/6c879a6bc419f7b067db2d9488d90933d18d3cb6/proatividade/RESEARCH.md",
+          "summary": "Vincular melhorias a necessidade e fontes reais."
+        },
+        {
+          "path": "demos/COMMERCIAL-PARITY.md",
+          "blobSha": "1e5ec31abdedbcdd0fe5610c752f3befdcdac273",
+          "methodSha": "6c879a6bc419f7b067db2d9488d90933d18d3cb6",
+          "full": false,
+          "evidence": "https://github.com/CristianoRFB/rfb-method-gpt/blob/6c879a6bc419f7b067db2d9488d90933d18d3cb6/demos/COMMERCIAL-PARITY.md",
+          "summary": "Veracidade comercial, identidade, pertinência de evidências; não inventar preço ou resultados."
+        }
+      ],
+      "gates": [
+        {
+          "id": "PRV-G0",
+          "status": "NOT_RUN",
+          "reason": "Sem evidência de execução integral; leitura e hashes não comprovam aprovação."
+        },
+        {
+          "id": "PRV-G1",
+          "status": "NOT_RUN",
+          "reason": "Sem evidência de execução integral; leitura e hashes não comprovam aprovação."
+        },
+        {
+          "id": "PRV-G2",
+          "status": "NOT_RUN",
+          "reason": "Sem evidência de execução integral; leitura e hashes não comprovam aprovação."
+        }
+      ]
+    },
+    {
+      "id": "CR",
+      "applicable": true,
+      "reason": "Global",
+      "reads": [
+        {
+          "path": "criatividade/README.md",
+          "blobSha": "d2bd822f0b22636c9a008db6b872ed0ea873cf58",
+          "methodSha": "6c879a6bc419f7b067db2d9488d90933d18d3cb6",
+          "full": false,
+          "evidence": "https://github.com/CristianoRFB/rfb-method-gpt/blob/6c879a6bc419f7b067db2d9488d90933d18d3cb6/criatividade/README.md",
+          "summary": "Três conceitos distintos e escolha por função e identidade."
+        },
+        {
+          "path": "criatividade/RESEARCH.md",
+          "blobSha": "fafe89a7cd17fe6f1c65f3c1b5b820d805972119",
+          "methodSha": "6c879a6bc419f7b067db2d9488d90933d18d3cb6",
+          "full": false,
+          "evidence": "https://github.com/CristianoRFB/rfb-method-gpt/blob/6c879a6bc419f7b067db2d9488d90933d18d3cb6/criatividade/RESEARCH.md",
+          "summary": "Comparar referências e adaptar mecanismos sem copiar marca."
+        }
+      ],
+      "gates": [
+        {
+          "id": "CR-G0",
+          "status": "NOT_RUN",
+          "reason": "Sem evidência de execução integral; leitura e hashes não comprovam aprovação."
+        },
+        {
+          "id": "CR-G1",
+          "status": "NOT_RUN",
+          "reason": "Sem evidência de execução integral; leitura e hashes não comprovam aprovação."
+        },
+        {
+          "id": "CR-G2",
+          "status": "NOT_RUN",
+          "reason": "Sem evidência de execução integral; leitura e hashes não comprovam aprovação."
+        }
+      ]
+    },
+    {
+      "id": "BEYOND",
+      "applicable": true,
+      "reason": "Global",
+      "reads": [
+        {
+          "path": "beyond/README.md",
+          "blobSha": "6fc1a985cc47c169a4220368c9761973150aa13f",
+          "methodSha": "6c879a6bc419f7b067db2d9488d90933d18d3cb6",
+          "full": false,
+          "evidence": "https://github.com/CristianoRFB/rfb-method-gpt/blob/6c879a6bc419f7b067db2d9488d90933d18d3cb6/beyond/README.md",
+          "summary": "Acabamento, revisão material e melhoria além do mínimo sem ampliar escopo indevidamente."
+        },
+        {
+          "path": "beyond/MEDIA-SVG.md",
+          "blobSha": "2dc3442b5ad36cf953c250187d1057a7e6236567",
+          "methodSha": "6c879a6bc419f7b067db2d9488d90933d18d3cb6",
+          "full": false,
+          "evidence": "https://github.com/CristianoRFB/rfb-method-gpt/blob/6c879a6bc419f7b067db2d9488d90933d18d3cb6/beyond/MEDIA-SVG.md",
+          "summary": "SVG semântico para ícones, fotos/capturas reais autorizadas, otimização e revisão."
+        },
+        {
+          "path": "beyond/RESEARCH.md",
+          "blobSha": "5c55576fee1f79ef49aa36cbd188cbbac22bb3c7",
+          "methodSha": "6c879a6bc419f7b067db2d9488d90933d18d3cb6",
+          "full": false,
+          "evidence": "https://github.com/CristianoRFB/rfb-method-gpt/blob/6c879a6bc419f7b067db2d9488d90933d18d3cb6/beyond/RESEARCH.md",
+          "summary": "Pesquisa relevante ao acabamento, não mídia ou referência fictícia."
+        }
+      ],
+      "gates": [
+        {
+          "id": "B-G0",
+          "status": "NOT_RUN",
+          "reason": "Sem evidência de execução integral; leitura e hashes não comprovam aprovação."
+        },
+        {
+          "id": "B-G1",
+          "status": "NOT_RUN",
+          "reason": "Sem evidência de execução integral; leitura e hashes não comprovam aprovação."
+        },
+        {
+          "id": "B-G2",
+          "status": "NOT_RUN",
+          "reason": "Sem evidência de execução integral; leitura e hashes não comprovam aprovação."
+        },
+        {
+          "id": "B-G3",
+          "status": "NOT_RUN",
+          "reason": "Sem evidência de execução integral; leitura e hashes não comprovam aprovação."
+        }
+      ]
+    },
+    {
+      "id": "COMPLIANCE",
+      "applicable": true,
+      "reason": "Global",
+      "reads": [
+        {
+          "path": "compliance/README.md",
+          "blobSha": "32276d97b38a14f5117d9bb69b737dcc35ad287e",
+          "methodSha": "6c879a6bc419f7b067db2d9488d90933d18d3cb6",
+          "full": false,
+          "evidence": "https://github.com/CristianoRFB/rfb-method-gpt/blob/6c879a6bc419f7b067db2d9488d90933d18d3cb6/compliance/README.md",
+          "summary": "CG0–3, recibos por documento e gates com evidência, CLI ou manual explícito."
+        },
+        {
+          "path": "compliance/catalog.json",
+          "blobSha": "d8130e5c075c80cd62a5b4ae4a85e73dd99131ba",
+          "methodSha": "6c879a6bc419f7b067db2d9488d90933d18d3cb6",
+          "full": false,
+          "evidence": "https://github.com/CristianoRFB/rfb-method-gpt/blob/6c879a6bc419f7b067db2d9488d90933d18d3cb6/compliance/catalog.json",
+          "summary": "Classificar todos os 31 módulos e facets aplicáveis; IDs, documentos e gates congelados."
+        },
+        {
+          "path": "compliance/BOOTSTRAP.md",
+          "blobSha": "1dc765f8d86897523c10d4a8c68ef0024df66066",
+          "methodSha": "6c879a6bc419f7b067db2d9488d90933d18d3cb6",
+          "full": false,
+          "evidence": "https://github.com/CristianoRFB/rfb-method-gpt/blob/6c879a6bc419f7b067db2d9488d90933d18d3cb6/compliance/BOOTSTRAP.md",
+          "summary": "ACT0–4: entrada canônica, leitura integral, preflight fail-closed e revalidação."
+        }
+      ],
+      "gates": [
+        {
+          "id": "CG0",
+          "status": "NOT_RUN",
+          "reason": "Sem evidência de execução integral; leitura e hashes não comprovam aprovação."
+        },
+        {
+          "id": "CG1",
+          "status": "NOT_RUN",
+          "reason": "Sem evidência de execução integral; leitura e hashes não comprovam aprovação."
+        },
+        {
+          "id": "CG2",
+          "status": "NOT_RUN",
+          "reason": "Sem evidência de execução integral; leitura e hashes não comprovam aprovação."
+        },
+        {
+          "id": "CG3",
+          "status": "NOT_RUN",
+          "reason": "Sem evidência de execução integral; leitura e hashes não comprovam aprovação."
+        },
+        {
+          "id": "activation",
+          "status": "NOT_RUN",
+          "reason": "Sem evidência de execução integral; leitura e hashes não comprovam aprovação."
+        }
+      ]
+    },
+    {
+      "id": "ANTI_AI",
+      "applicable": true,
+      "reason": "Global",
+      "reads": [
+        {
+          "path": "anti-ai/README.md",
+          "blobSha": "846ead1dc85f9b1612169495579f99a173b981d1",
+          "methodSha": "6c879a6bc419f7b067db2d9488d90933d18d3cb6",
+          "full": false,
+          "evidence": "https://github.com/CristianoRFB/rfb-method-gpt/blob/6c879a6bc419f7b067db2d9488d90933d18d3cb6/anti-ai/README.md",
+          "summary": "Originalidade contextual, não detector de IA como prova."
+        },
+        {
+          "path": "anti-ai/GATES.md",
+          "blobSha": "17fb048d32b8b8630d538f74a6a291b2a311af7e",
+          "methodSha": "6c879a6bc419f7b067db2d9488d90933d18d3cb6",
+          "full": false,
+          "evidence": "https://github.com/CristianoRFB/rfb-method-gpt/blob/6c879a6bc419f7b067db2d9488d90933d18d3cb6/anti-ai/GATES.md",
+          "summary": "AAS-01–10, marca real, legibilidade, interação e revisão de evidências."
+        },
+        {
+          "path": "anti-ai/ANTI-PATTERNS.md",
+          "blobSha": "7e45e6a447689fd77e9759ad991bf4dfc413e529",
+          "methodSha": "6c879a6bc419f7b067db2d9488d90933d18d3cb6",
+          "full": false,
+          "evidence": "https://github.com/CristianoRFB/rfb-method-gpt/blob/6c879a6bc419f7b067db2d9488d90933d18d3cb6/anti-ai/ANTI-PATTERNS.md",
+          "summary": "Evitar copy vaga, visual genérico, cards excessivos, mídia e números falsos."
+        },
+        {
+          "path": "skills/anti-ai/SKILL.md",
+          "blobSha": "67506884444ff9b00573c58cfdb633f6a99f0b9d",
+          "methodSha": "6c879a6bc419f7b067db2d9488d90933d18d3cb6",
+          "full": false,
+          "evidence": "https://github.com/CristianoRFB/rfb-method-gpt/blob/6c879a6bc419f7b067db2d9488d90933d18d3cb6/skills/anti-ai/SKILL.md",
+          "summary": "Crítica contextual, browser quando disponível, não alegar ausência de slop sem prova."
+        },
+        {
+          "path": "anti-ai/REVIEW-TEMPLATE.md",
+          "blobSha": "a5d3ed668ef3142dc236506d3be44b69f3c1562e",
+          "methodSha": "6c879a6bc419f7b067db2d9488d90933d18d3cb6",
+          "full": false,
+          "evidence": "https://github.com/CristianoRFB/rfb-method-gpt/blob/6c879a6bc419f7b067db2d9488d90933d18d3cb6/anti-ai/REVIEW-TEMPLATE.md",
+          "summary": "Registrar alternativas, defeitos concretos, correções e validação."
+        }
+      ],
+      "gates": [
+        {
+          "id": "quality_review",
+          "status": "NOT_RUN",
+          "reason": "Sem evidência de execução integral; leitura e hashes não comprovam aprovação."
+        }
+      ]
+    },
+    {
+      "id": "QA",
+      "applicable": true,
+      "reason": "Escopo R14: produto existente, interface, segurança, GitHub, portfólio, contratos HTTP e release Cloudflare.",
+      "reads": [
+        {
+          "path": "qa/README.md",
+          "blobSha": "2670872c7f3a06ead626076a1336aef720022d9c",
+          "methodSha": "6c879a6bc419f7b067db2d9488d90933d18d3cb6",
+          "full": false,
+          "evidence": "https://github.com/CristianoRFB/rfb-method-gpt/blob/6c879a6bc419f7b067db2d9488d90933d18d3cb6/qa/README.md",
+          "summary": "QA real com inventário, cenários e evidência; NOT_RUN quando executor indisponível."
+        },
+        {
+          "path": "qa/TEST-CATALOG.md",
+          "blobSha": "bd856a6187821be1cfe447260beaa96795b1cd21",
+          "methodSha": "6c879a6bc419f7b067db2d9488d90933d18d3cb6",
+          "full": false,
+          "evidence": "https://github.com/CristianoRFB/rfb-method-gpt/blob/6c879a6bc419f7b067db2d9488d90933d18d3cb6/qa/TEST-CATALOG.md",
+          "summary": "Mapear casos funcionais, adversariais, regressivos e visuais."
+        },
+        {
+          "path": "qa/ORGANIZATION.md",
+          "blobSha": "d8199677a7304a088e05a8a49b949dd117a78072",
+          "methodSha": "6c879a6bc419f7b067db2d9488d90933d18d3cb6",
+          "full": false,
+          "evidence": "https://github.com/CristianoRFB/rfb-method-gpt/blob/6c879a6bc419f7b067db2d9488d90933d18d3cb6/qa/ORGANIZATION.md",
+          "summary": "Separar testes, resultados, achados e rastreabilidade."
+        },
+        {
+          "path": "qa/RUNBOOK.md",
+          "blobSha": "80142ed587e777f1c0f01e1c008498300547ab94",
+          "methodSha": "6c879a6bc419f7b067db2d9488d90933d18d3cb6",
+          "full": false,
+          "evidence": "https://github.com/CristianoRFB/rfb-method-gpt/blob/6c879a6bc419f7b067db2d9488d90933d18d3cb6/qa/RUNBOOK.md",
+          "summary": "Executar casos e guardar resultados de ambiente/versão específicos."
+        },
+        {
+          "path": "qa/EVIDENCE.md",
+          "blobSha": "9ea8ab77d411d10b3b1fbbe51d41874c1f0c367e",
+          "methodSha": "6c879a6bc419f7b067db2d9488d90933d18d3cb6",
+          "full": false,
+          "evidence": "https://github.com/CristianoRFB/rfb-method-gpt/blob/6c879a6bc419f7b067db2d9488d90933d18d3cb6/qa/EVIDENCE.md",
+          "summary": "Provas reais sanitizadas, não screenshots fabricados ou logs com PII."
+        },
+        {
+          "path": "qa/EXECUTORS.md",
+          "blobSha": "dcbcd98e2bfdde5e69d621d8c327d7952dc51b43",
+          "methodSha": "6c879a6bc419f7b067db2d9488d90933d18d3cb6",
+          "full": false,
+          "evidence": "https://github.com/CristianoRFB/rfb-method-gpt/blob/6c879a6bc419f7b067db2d9488d90933d18d3cb6/qa/EXECUTORS.md",
+          "summary": "Distinguir browser, shell, MCP e capacidades reais de cada executor."
+        },
+        {
+          "path": "qa/VISUAL-QA.md",
+          "blobSha": "5829d8b13e09253701869a60cf3c9b91562b285f",
+          "methodSha": "6c879a6bc419f7b067db2d9488d90933d18d3cb6",
+          "full": false,
+          "evidence": "https://github.com/CristianoRFB/rfb-method-gpt/blob/6c879a6bc419f7b067db2d9488d90933d18d3cb6/qa/VISUAL-QA.md",
+          "summary": "VQ-01–04: contrato visual, geometria, screenshots e crítica observada."
+        }
+      ],
+      "gates": [
+        {
+          "id": "runtime",
+          "status": "NOT_RUN",
+          "reason": "Sem evidência de execução integral; leitura e hashes não comprovam aprovação."
+        },
+        {
+          "id": "evidence",
+          "status": "NOT_RUN",
+          "reason": "Sem evidência de execução integral; leitura e hashes não comprovam aprovação."
+        }
+      ]
+    },
+    {
+      "id": "DESIGN",
+      "applicable": true,
+      "reason": "Escopo R14: produto existente, interface, segurança, GitHub, portfólio, contratos HTTP e release Cloudflare.",
+      "reads": [
+        {
+          "path": "skills/design/SKILL.md",
+          "blobSha": "4b4ac599b82c69866af91a00c5556b7ec574ab02",
+          "methodSha": "6c879a6bc419f7b067db2d9488d90933d18d3cb6",
+          "full": false,
+          "evidence": "https://github.com/CristianoRFB/rfb-method-gpt/blob/6c879a6bc419f7b067db2d9488d90933d18d3cb6/skills/design/SKILL.md",
+          "summary": "Brief, referências, três direções, tokens, implementação e crítica visual."
+        },
+        {
+          "path": "docs/DESIGN-QUALITY.md",
+          "blobSha": "38b56938bd34386707b947d1a14936e0c7b4e361",
+          "methodSha": "6c879a6bc419f7b067db2d9488d90933d18d3cb6",
+          "full": false,
+          "evidence": "https://github.com/CristianoRFB/rfb-method-gpt/blob/6c879a6bc419f7b067db2d9488d90933d18d3cb6/docs/DESIGN-QUALITY.md",
+          "summary": "Pipeline de design, hierarquia, mídia, rubrica observada e revisão."
+        },
+        {
+          "path": "brand/README.md",
+          "blobSha": "8be02e5e449a267a4e8fd7e5e86e789906de5fc5",
+          "methodSha": "6c879a6bc419f7b067db2d9488d90933d18d3cb6",
+          "full": false,
+          "evidence": "https://github.com/CristianoRFB/rfb-method-gpt/blob/6c879a6bc419f7b067db2d9488d90933d18d3cb6/brand/README.md",
+          "summary": "Logo própria e assinatura institucional secundária; não trocar identidade sem autorização."
+        },
+        {
+          "path": "brand/assinatura-rfb.svg",
+          "blobSha": "7238d443c37e57ba4dfb3db4bf333e1a929a309f",
+          "methodSha": "6c879a6bc419f7b067db2d9488d90933d18d3cb6",
+          "full": false,
+          "evidence": "https://github.com/CristianoRFB/rfb-method-gpt/blob/6c879a6bc419f7b067db2d9488d90933d18d3cb6/brand/assinatura-rfb.svg",
+          "summary": "Asset institucional de referência; não usar como logo principal Nexus7."
+        },
+        {
+          "path": "beyond/MEDIA-SVG.md",
+          "blobSha": "2dc3442b5ad36cf953c250187d1057a7e6236567",
+          "methodSha": "6c879a6bc419f7b067db2d9488d90933d18d3cb6",
+          "full": false,
+          "evidence": "https://github.com/CristianoRFB/rfb-method-gpt/blob/6c879a6bc419f7b067db2d9488d90933d18d3cb6/beyond/MEDIA-SVG.md",
+          "summary": "SVG semântico para ícones, fotos/capturas reais autorizadas, otimização e revisão."
+        },
+        {
+          "path": "qa/VISUAL-QA.md",
+          "blobSha": "5829d8b13e09253701869a60cf3c9b91562b285f",
+          "methodSha": "6c879a6bc419f7b067db2d9488d90933d18d3cb6",
+          "full": false,
+          "evidence": "https://github.com/CristianoRFB/rfb-method-gpt/blob/6c879a6bc419f7b067db2d9488d90933d18d3cb6/qa/VISUAL-QA.md",
+          "summary": "VQ-01–04: contrato visual, geometria, screenshots e crítica observada."
+        },
+        {
+          "path": "qa/VISUAL-SELF-CORRECTION.md",
+          "blobSha": "cd3a5e10f05c092c9b91734a24c9ef3c45d26ad1",
+          "methodSha": "6c879a6bc419f7b067db2d9488d90933d18d3cb6",
+          "full": false,
+          "evidence": "https://github.com/CristianoRFB/rfb-method-gpt/blob/6c879a6bc419f7b067db2d9488d90933d18d3cb6/qa/VISUAL-SELF-CORRECTION.md",
+          "summary": "Capturar, abrir, registrar defeitos, corrigir, recapturar e comparar."
+        }
+      ],
+      "gates": [
+        {
+          "id": "assets",
+          "status": "NOT_RUN",
+          "reason": "Sem evidência de execução integral; leitura e hashes não comprovam aprovação."
+        },
+        {
+          "id": "svg",
+          "status": "NOT_RUN",
+          "reason": "Sem evidência de execução integral; leitura e hashes não comprovam aprovação."
+        },
+        {
+          "id": "visual",
+          "status": "NOT_RUN",
+          "reason": "Sem evidência de execução integral; leitura e hashes não comprovam aprovação."
+        },
+        {
+          "id": "visual_quality",
+          "status": "NOT_RUN",
+          "reason": "Sem evidência de execução integral; leitura e hashes não comprovam aprovação."
+        },
+        {
+          "id": "visual_self_correction",
+          "status": "NOT_RUN",
+          "reason": "Sem evidência de execução integral; leitura e hashes não comprovam aprovação."
+        }
+      ]
+    },
+    {
+      "id": "DEMOS",
+      "applicable": false,
+      "reason": "Portfólio institucional; nenhuma demo de lead criada, exemplos ilustrativos removidos.",
+      "reads": [],
+      "gates": [
+        {
+          "id": "parity",
+          "status": "NOT_RUN",
+          "reason": "Sem evidência de execução integral; leitura e hashes não comprovam aprovação."
+        },
+        {
+          "id": "v7",
+          "status": "NOT_RUN",
+          "reason": "Sem evidência de execução integral; leitura e hashes não comprovam aprovação."
+        },
+        {
+          "id": "delivery",
+          "status": "NOT_RUN",
+          "reason": "Sem evidência de execução integral; leitura e hashes não comprovam aprovação."
+        },
+        {
+          "id": "realistic_content",
+          "status": "NOT_RUN",
+          "reason": "Sem evidência de execução integral; leitura e hashes não comprovam aprovação."
+        },
+        {
+          "id": "visual_quality",
+          "status": "NOT_RUN",
+          "reason": "Sem evidência de execução integral; leitura e hashes não comprovam aprovação."
+        },
+        {
+          "id": "visual_self_correction",
+          "status": "NOT_RUN",
+          "reason": "Sem evidência de execução integral; leitura e hashes não comprovam aprovação."
+        }
+      ]
+    },
+    {
+      "id": "HUMAN",
+      "applicable": false,
+      "reason": "Sem prospecção, negociação ou envio.",
+      "reads": [],
+      "gates": [
+        {
+          "id": "lead_context",
+          "status": "NOT_RUN",
+          "reason": "Sem evidência de execução integral; leitura e hashes não comprovam aprovação."
+        },
+        {
+          "id": "ethical_contact",
+          "status": "NOT_RUN",
+          "reason": "Sem evidência de execução integral; leitura e hashes não comprovam aprovação."
+        }
+      ]
+    },
+    {
+      "id": "MYOWN",
+      "applicable": false,
+      "reason": "Método é fonte de leitura; alvo é Nexus7.",
+      "reads": [],
+      "gates": [
+        {
+          "id": "baseline",
+          "status": "NOT_RUN",
+          "reason": "Sem evidência de execução integral; leitura e hashes não comprovam aprovação."
+        },
+        {
+          "id": "evaluation",
+          "status": "NOT_RUN",
+          "reason": "Sem evidência de execução integral; leitura e hashes não comprovam aprovação."
+        }
+      ]
+    },
+    {
+      "id": "PORTFOLIO",
+      "applicable": true,
+      "reason": "Escopo R14: produto existente, interface, segurança, GitHub, portfólio, contratos HTTP e release Cloudflare.",
+      "reads": [
+        {
+          "path": "portfolio/README.md",
+          "blobSha": "f07d0019ad822a96a84b71bb037d6edad8171eaa",
+          "methodSha": "6c879a6bc419f7b067db2d9488d90933d18d3cb6",
+          "full": false,
+          "evidence": "https://github.com/CristianoRFB/rfb-method-gpt/blob/6c879a6bc419f7b067db2d9488d90933d18d3cb6/portfolio/README.md",
+          "summary": "Distinguir portfólios e blueprints de produtos reais, sem claims fictícios."
+        },
+        {
+          "path": "portfolio/INDICE-14-PROJETOS.md",
+          "blobSha": "bee14351fc67c602587c299656d6e55b9742b032",
+          "methodSha": "6c879a6bc419f7b067db2d9488d90933d18d3cb6",
+          "full": false,
+          "evidence": "https://github.com/CristianoRFB/rfb-method-gpt/blob/6c879a6bc419f7b067db2d9488d90933d18d3cb6/portfolio/INDICE-14-PROJETOS.md",
+          "summary": "Índice de ideias RFB Labs não é catálogo de projetos publicados da Nexus7."
+        },
+        {
+          "path": "portfolio/STATE.json",
+          "blobSha": "2fdaab2d24c5fc20f6fd741ad8a0648463d59d60",
+          "methodSha": "6c879a6bc419f7b067db2d9488d90933d18d3cb6",
+          "full": false,
+          "evidence": "https://github.com/CristianoRFB/rfb-method-gpt/blob/6c879a6bc419f7b067db2d9488d90933d18d3cb6/portfolio/STATE.json",
+          "summary": "Estado de outros projetos e sites; não alterar ou confundir com Nexus7."
+        },
+        {
+          "path": "portfolio/README-PROTOCOL.md",
+          "blobSha": "ebee14531c149454bc57d4af0f1075bb34cdc916",
+          "methodSha": "6c879a6bc419f7b067db2d9488d90933d18d3cb6",
+          "full": false,
+          "evidence": "https://github.com/CristianoRFB/rfb-method-gpt/blob/6c879a6bc419f7b067db2d9488d90933d18d3cb6/portfolio/README-PROTOCOL.md",
+          "summary": "README com identidade, provas reais, arquitetura e galeria com manifesto."
+        }
+      ],
+      "gates": [
+        {
+          "id": "project_evidence",
+          "status": "NOT_RUN",
+          "reason": "Sem evidência de execução integral; leitura e hashes não comprovam aprovação."
+        }
+      ]
+    },
+    {
+      "id": "STARTER",
+      "applicable": false,
+      "reason": "Produto existente, sem starter pack.",
+      "reads": [],
+      "gates": [
+        {
+          "id": "starter_acceptance",
+          "status": "NOT_RUN",
+          "reason": "Sem evidência de execução integral; leitura e hashes não comprovam aprovação."
+        }
+      ]
+    },
+    {
+      "id": "CODEX_PC",
+      "applicable": false,
+      "reason": "Chat Normal com MCPs, sem transferência a Codex PC.",
+      "reads": [],
+      "gates": [
+        {
+          "id": "handoff",
+          "status": "NOT_RUN",
+          "reason": "Sem evidência de execução integral; leitura e hashes não comprovam aprovação."
+        }
+      ]
+    },
+    {
+      "id": "INITIAL_DEVELOPMENT",
+      "applicable": false,
+      "reason": "Evolução de site existente.",
+      "reads": [],
+      "gates": [
+        {
+          "id": "skill_acceptance",
+          "status": "NOT_RUN",
+          "reason": "Sem evidência de execução integral; leitura e hashes não comprovam aprovação."
+        }
+      ]
+    },
+    {
+      "id": "DEVELOPMENT",
+      "applicable": true,
+      "reason": "Escopo R14: produto existente, interface, segurança, GitHub, portfólio, contratos HTTP e release Cloudflare.",
+      "reads": [
+        {
+          "path": "skills/development/SKILL.md",
+          "blobSha": "05b75d4fd38c6dae93095f461eb878ce3cb44f80",
+          "methodSha": "6c879a6bc419f7b067db2d9488d90933d18d3cb6",
+          "full": false,
+          "evidence": "https://github.com/CristianoRFB/rfb-method-gpt/blob/6c879a6bc419f7b067db2d9488d90933d18d3cb6/skills/development/SKILL.md",
+          "summary": "Implementação real em fatias, testes e rastreabilidade."
+        }
+      ],
+      "gates": [
+        {
+          "id": "skill_acceptance",
+          "status": "NOT_RUN",
+          "reason": "Sem evidência de execução integral; leitura e hashes não comprovam aprovação."
+        }
+      ]
+    },
+    {
+      "id": "AUDIT",
+      "applicable": true,
+      "reason": "Escopo R14: produto existente, interface, segurança, GitHub, portfólio, contratos HTTP e release Cloudflare.",
+      "reads": [
+        {
+          "path": "skills/audit/SKILL.md",
+          "blobSha": "4a36cc13b90ae9a3baea8acb29b694a79b654b8c",
+          "methodSha": "6c879a6bc419f7b067db2d9488d90933d18d3cb6",
+          "full": false,
+          "evidence": "https://github.com/CristianoRFB/rfb-method-gpt/blob/6c879a6bc419f7b067db2d9488d90933d18d3cb6/skills/audit/SKILL.md",
+          "summary": "Auditoria baseada em evidência, causa raiz e reteste."
+        }
+      ],
+      "gates": [
+        {
+          "id": "skill_acceptance",
+          "status": "NOT_RUN",
+          "reason": "Sem evidência de execução integral; leitura e hashes não comprovam aprovação."
+        }
+      ]
+    },
+    {
+      "id": "PAYMENTS",
+      "applicable": false,
+      "reason": "Sem checkout ou cobrança.",
+      "reads": [],
+      "gates": [
+        {
+          "id": "skill_acceptance",
+          "status": "NOT_RUN",
+          "reason": "Sem evidência de execução integral; leitura e hashes não comprovam aprovação."
+        }
+      ]
+    },
+    {
+      "id": "INTEGRATIONS",
+      "applicable": true,
+      "reason": "Escopo R14: produto existente, interface, segurança, GitHub, portfólio, contratos HTTP e release Cloudflare.",
+      "reads": [
+        {
+          "path": "skills/integrations/SKILL.md",
+          "blobSha": "a164c580bd7c3871813d90f195fb9f0bbb4838bb",
+          "methodSha": "6c879a6bc419f7b067db2d9488d90933d18d3cb6",
+          "full": false,
+          "evidence": "https://github.com/CristianoRFB/rfb-method-gpt/blob/6c879a6bc419f7b067db2d9488d90933d18d3cb6/skills/integrations/SKILL.md",
+          "summary": "Verificar contratos, integrações, falhas e segurança antes de alterar."
+        }
+      ],
+      "gates": [
+        {
+          "id": "skill_acceptance",
+          "status": "NOT_RUN",
+          "reason": "Sem evidência de execução integral; leitura e hashes não comprovam aprovação."
+        }
+      ]
+    },
+    {
+      "id": "API_DEVELOPMENT",
+      "applicable": false,
+      "reason": "Não criar API de negócio nova; rotas HTTP existentes preservadas.",
+      "reads": [],
+      "gates": [
+        {
+          "id": "skill_acceptance",
+          "status": "NOT_RUN",
+          "reason": "Sem evidência de execução integral; leitura e hashes não comprovam aprovação."
+        }
+      ]
+    },
+    {
+      "id": "API_CONTRACTS",
+      "applicable": true,
+      "reason": "Escopo R14: produto existente, interface, segurança, GitHub, portfólio, contratos HTTP e release Cloudflare.",
+      "reads": [
+        {
+          "path": "skills/api-contracts/SKILL.md",
+          "blobSha": "c25e53ea08b373f7a0f86ec28e2db45d265c0b7d",
+          "methodSha": "6c879a6bc419f7b067db2d9488d90933d18d3cb6",
+          "full": false,
+          "evidence": "https://github.com/CristianoRFB/rfb-method-gpt/blob/6c879a6bc419f7b067db2d9488d90933d18d3cb6/skills/api-contracts/SKILL.md",
+          "summary": "Preservar contratos HTTP, schemas, erros e testes negativos."
+        }
+      ],
+      "gates": [
+        {
+          "id": "skill_acceptance",
+          "status": "NOT_RUN",
+          "reason": "Sem evidência de execução integral; leitura e hashes não comprovam aprovação."
+        }
+      ]
+    },
+    {
+      "id": "ALTERNATIVES",
+      "applicable": true,
+      "reason": "Escopo R14: produto existente, interface, segurança, GitHub, portfólio, contratos HTTP e release Cloudflare.",
+      "reads": [
+        {
+          "path": "skills/alternatives/SKILL.md",
+          "blobSha": "d9be056b1a4d618526669e7992fa94fead3207af",
+          "methodSha": "6c879a6bc419f7b067db2d9488d90933d18d3cb6",
+          "full": false,
+          "evidence": "https://github.com/CristianoRFB/rfb-method-gpt/blob/6c879a6bc419f7b067db2d9488d90933d18d3cb6/skills/alternatives/SKILL.md",
+          "summary": "Pesquisar alternativa autorizada e gratuita a bloqueios, sem simulação."
+        },
+        {
+          "path": "alternatives/README.md",
+          "blobSha": "48252b819a1ddd1dd7dfa93aff8f779eeed80f85",
+          "methodSha": "6c879a6bc419f7b067db2d9488d90933d18d3cb6",
+          "full": false,
+          "evidence": "https://github.com/CristianoRFB/rfb-method-gpt/blob/6c879a6bc419f7b067db2d9488d90933d18d3cb6/alternatives/README.md",
+          "summary": "Registrar limitações de ferramentas e alternativas concretas."
+        }
+      ],
+      "gates": [
+        {
+          "id": "skill_acceptance",
+          "status": "NOT_RUN",
+          "reason": "Sem evidência de execução integral; leitura e hashes não comprovam aprovação."
+        }
+      ]
+    },
+    {
+      "id": "CLOUDFLARE_INTEGRATION",
+      "applicable": true,
+      "reason": "Escopo R14: produto existente, interface, segurança, GitHub, portfólio, contratos HTTP e release Cloudflare.",
+      "reads": [
+        {
+          "path": "skills/cloudflare-integration/SKILL.md",
+          "blobSha": "4d497c94348243e658c2b7675f5d86892e97aa7e",
+          "methodSha": "6c879a6bc419f7b067db2d9488d90933d18d3cb6",
+          "full": false,
+          "evidence": "https://github.com/CristianoRFB/rfb-method-gpt/blob/6c879a6bc419f7b067db2d9488d90933d18d3cb6/skills/cloudflare-integration/SKILL.md",
+          "summary": "Confirmar conta, recursos, bindings, staging, deploy e rollback."
+        }
+      ],
+      "gates": [
+        {
+          "id": "skill_acceptance",
+          "status": "NOT_RUN",
+          "reason": "Sem evidência de execução integral; leitura e hashes não comprovam aprovação."
+        }
+      ]
+    },
+    {
+      "id": "FULL_SYSTEM_LIFECYCLE",
+      "applicable": true,
+      "reason": "Global",
+      "reads": [
+        {
+          "path": "lifecycle/README.md",
+          "blobSha": "79d86ed5a02d17d0531db4cde9bce3ab417c0cb1",
+          "methodSha": "6c879a6bc419f7b067db2d9488d90933d18d3cb6",
+          "full": false,
+          "evidence": "https://github.com/CristianoRFB/rfb-method-gpt/blob/6c879a6bc419f7b067db2d9488d90933d18d3cb6/lifecycle/README.md",
+          "summary": "Avaliar lifecycle integral conforme escopo e estado real."
+        },
+        {
+          "path": "lifecycle/catalog.json",
+          "blobSha": "c146c2913bbcc718f645e7b9eb8767151c59f948",
+          "methodSha": "6c879a6bc419f7b067db2d9488d90933d18d3cb6",
+          "full": false,
+          "evidence": "https://github.com/CristianoRFB/rfb-method-gpt/blob/6c879a6bc419f7b067db2d9488d90933d18d3cb6/lifecycle/catalog.json",
+          "summary": "13 áreas e estágios L01–L15 com critérios verificáveis, não declarar maturidade fictícia."
+        },
+        {
+          "path": "lifecycle/RFB-INTEGRATION.md",
+          "blobSha": "a9c6a63ffe8bae2701f8b2bcbb224fee080dd861",
+          "methodSha": "6c879a6bc419f7b067db2d9488d90933d18d3cb6",
+          "full": false,
+          "evidence": "https://github.com/CristianoRFB/rfb-method-gpt/blob/6c879a6bc419f7b067db2d9488d90933d18d3cb6/lifecycle/RFB-INTEGRATION.md",
+          "summary": "Cruzar lifecycle com protocolos, promoção e evidência final."
+        }
+      ],
+      "gates": [
+        {
+          "id": "inventory",
+          "status": "NOT_RUN",
+          "reason": "Sem evidência de execução integral; leitura e hashes não comprovam aprovação."
+        },
+        {
+          "id": "execution",
+          "status": "NOT_RUN",
+          "reason": "Sem evidência de execução integral; leitura e hashes não comprovam aprovação."
+        },
+        {
+          "id": "promotion",
+          "status": "NOT_RUN",
+          "reason": "Sem evidência de execução integral; leitura e hashes não comprovam aprovação."
+        },
+        {
+          "id": "final",
+          "status": "NOT_RUN",
+          "reason": "Sem evidência de execução integral; leitura e hashes não comprovam aprovação."
+        }
+      ]
+    },
+    {
+      "id": "TRIPLE_VERIFICATION",
+      "applicable": true,
+      "reason": "Global",
+      "reads": [
+        {
+          "path": "qa/TRIPLE-VERIFICATION.md",
+          "blobSha": "33549352b7cc2a90265bf41daaeb929e2805875d",
+          "methodSha": "6c879a6bc419f7b067db2d9488d90933d18d3cb6",
+          "full": false,
+          "evidence": "https://github.com/CristianoRFB/rfb-method-gpt/blob/6c879a6bc419f7b067db2d9488d90933d18d3cb6/qa/TRIPLE-VERIFICATION.md",
+          "summary": "Três rodadas nominal, adversarial e regressiva com evidência e sem alegar independência inexistente."
+        }
+      ],
+      "gates": [
+        {
+          "id": "TV-G0",
+          "status": "NOT_RUN",
+          "reason": "Sem evidência de execução integral; leitura e hashes não comprovam aprovação."
+        },
+        {
+          "id": "TV-G1",
+          "status": "NOT_RUN",
+          "reason": "Sem evidência de execução integral; leitura e hashes não comprovam aprovação."
+        },
+        {
+          "id": "TV-G2",
+          "status": "NOT_RUN",
+          "reason": "Sem evidência de execução integral; leitura e hashes não comprovam aprovação."
+        },
+        {
+          "id": "TV-G3",
+          "status": "NOT_RUN",
+          "reason": "Sem evidência de execução integral; leitura e hashes não comprovam aprovação."
+        }
+      ]
+    },
+    {
+      "id": "COMMERCIAL_STRICT",
+      "applicable": true,
+      "reason": "Escopo R14: produto existente, interface, segurança, GitHub, portfólio, contratos HTTP e release Cloudflare.",
+      "reads": [
+        {
+          "path": "docs/COMMERCIAL-DEMO-AND-EVOLVE.md",
+          "blobSha": "ec138fbdda6eae8de51c09e23bb589a1e325628f",
+          "methodSha": "6c879a6bc419f7b067db2d9488d90933d18d3cb6",
+          "full": false,
+          "evidence": "https://github.com/CristianoRFB/rfb-method-gpt/blob/6c879a6bc419f7b067db2d9488d90933d18d3cb6/docs/COMMERCIAL-DEMO-AND-EVOLVE.md",
+          "summary": "Evolução rastreada; DEMO STRICT apenas quando demo real de lead no escopo."
+        },
+        {
+          "path": "commercial/README.md",
+          "blobSha": "25d13e52f630445492a53e67ffc6784766caa0f7",
+          "methodSha": "6c879a6bc419f7b067db2d9488d90933d18d3cb6",
+          "full": false,
+          "evidence": "https://github.com/CristianoRFB/rfb-method-gpt/blob/6c879a6bc419f7b067db2d9488d90933d18d3cb6/commercial/README.md",
+          "summary": "Gate comercial para demos; não falsificar métricas, preços, evidência nem envio."
+        },
+        {
+          "path": "demos/COMMERCIAL-PARITY.md",
+          "blobSha": "1e5ec31abdedbcdd0fe5610c752f3befdcdac273",
+          "methodSha": "6c879a6bc419f7b067db2d9488d90933d18d3cb6",
+          "full": false,
+          "evidence": "https://github.com/CristianoRFB/rfb-method-gpt/blob/6c879a6bc419f7b067db2d9488d90933d18d3cb6/demos/COMMERCIAL-PARITY.md",
+          "summary": "Veracidade comercial, identidade, pertinência de evidências; não inventar preço ou resultados."
+        }
+      ],
+      "gates": [
+        {
+          "id": "scope_acceptance",
+          "status": "NOT_RUN",
+          "reason": "Sem evidência de execução integral; leitura e hashes não comprovam aprovação."
+        },
+        {
+          "id": "research_relevance",
+          "status": "NOT_RUN",
+          "reason": "Sem evidência de execução integral; leitura e hashes não comprovam aprovação."
+        },
+        {
+          "id": "brand_and_strategy_parity",
+          "status": "NOT_RUN",
+          "reason": "Sem evidência de execução integral; leitura e hashes não comprovam aprovação."
+        },
+        {
+          "id": "autonomy",
+          "status": "NOT_RUN",
+          "reason": "Sem evidência de execução integral; leitura e hashes não comprovam aprovação."
+        }
+      ]
+    }
+  ],
+  "candidate": [
+    {
+      "pr": 17,
+      "head": "6f7b3e6249bbac7a7c7d020d06bd076f4564f78c",
+      "docs": [
+        {
+          "path": "demos/REACT-BITS.md",
+          "blob": "dd6d7872a6f581f2b4310f275dd2a20442b594ec"
+        },
+        {
+          "path": "compliance/catalog.json",
+          "blob": "118b92943b6b0ef6bec6b8892c7375bddb15617d"
+        },
+        {
+          "path": "demos/README.md",
+          "blob": "1bd5a5894c67e07c1d761abc5292d64d71b4271a"
+        },
+        {
+          "path": "skills/demos/SKILL.md",
+          "blob": "5f158280b05ea924588584e47198acdd3c0e862b"
+        }
+      ]
+    },
+    {
+      "pr": 21,
+      "head": "b32d0f5088f6b7b8f3ac661d7e6c7f9120d07d8f",
+      "docs": [
+        {
+          "path": "docs/MOTION-DESIGN.md",
+          "blob": "6988c0be98592d13deda33ffc853dd58856b9349"
+        },
+        {
+          "path": "qa/VISUAL-QA.md",
+          "blob": "c246732ba1bc1acf420265500de5867a2eb9ebcd"
+        },
+        {
+          "path": "skills/design/SKILL.md",
+          "blob": "0e84c217f5b352259dc4c444dc5a75135f5f0fc1"
+        },
+        {
+          "path": "compliance/catalog.json",
+          "blob": "bbc7264d98322d7fd68aa8236871c9edd0ec9a88"
+        }
+      ]
+    },
+    {
+      "pr": 22,
+      "head": "4fff8fcb2625b95e45b8e159899d383749c73149",
+      "docs": [
+        {
+          "path": "docs/DESIGN-INTELLIGENCE.md",
+          "blob": "2ba8bc34c4bb5cf794e2bc20422d6b9d75b17c76"
+        },
+        {
+          "path": "docs/UX-INTERACTION-STANDARD.md",
+          "blob": "ab3e79a05660eb6cfb3966ba539ff984be81d34a"
+        },
+        {
+          "path": "docs/DESIGN-QUALITY.md",
+          "blob": "0c8d4ab223317387a73d2f86e9d3bf4481f7974d"
+        },
+        {
+          "path": "docs/SECURITY.md",
+          "blob": "92532f37f8227b1dd803ff9243256e8786254c57"
+        },
+        {
+          "path": "skills/anti-ai/SKILL.md",
+          "blob": "8d38c2beae7f9be78a36bc519838677687ea01b7"
+        },
+        {
+          "path": "compliance/catalog.json",
+          "blob": "88c89c696ea6346050bf39e95eaab1d960532424"
+        }
+      ]
+    }
+  ],
+  "status": "MANUAL_READING_INDEX_RECONCILED_NOT_VERIFIED",
+  "limitations": [
+    "Ordem reconstruída de obtenção por lotes e checkpoints, não recibo de primeira leitura independente; não declarar full:true sem trilha integral.",
+    "CLI de compliance NOT_RUN. A leitura e inventário não autorizam promoção."
+  ]
+}

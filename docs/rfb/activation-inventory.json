@@ -1,0 +1,1182 @@
+{
+  "status": "PARTIAL_ACTIVATION_RECEIPT_NOT_HOMOLOGATION",
+  "activation": {
+    "request": "Executar 01_NEXUS7_RFB_CHAT_NORMAL.txt integralmente",
+    "objective": "Reconstruir a vitrine Nexus7 com base artística v2 azul, preservar funções e promover somente candidato homologado.",
+    "target": "Nexus7-DevStudio/nexus7-portifolio",
+    "methodRef": "6c879a6bc419f7b067db2d9488d90933d18d3cb6",
+    "scope": [
+      "github",
+      "implementation",
+      "ui",
+      "commercial",
+      "evolve",
+      "portfolio",
+      "audit",
+      "integrations",
+      "cloudflare",
+      "alternatives"
+    ],
+    "scopeEvidence": "TXT seções 00–12; produção v23 Worker stateless; referência v2; PR #16.",
+    "targetContextEvidence": [
+      "README, serviços, arquitetura, posicionamento, árvore e checkpoint do alvo consultados.",
+      "Módulos históricos v2 arquivados sem modificar runtime.",
+      "Rotas e lógica v23 consultadas, screenshots reais históricos inspecionados.",
+      "A ordem completa de primeira leitura e o recibo integral ainda não foram demonstrados; discoveryComplete não pode ser true."
+    ],
+    "discoveryComplete": false,
+    "entryOrder": [
+      "AGENTS.md",
+      "compliance/BOOTSTRAP.md",
+      "compliance/catalog.json",
+      "compliance/README.md"
+    ]
+  },
+  "modules": [
+    {
+      "id": "CORE",
+      "classification": "INEGOCIAVEL_GLOBAL",
+      "active": true,
+      "reason": "Global",
+      "docs": [
+        {
+          "path": "AGENTS.md",
+          "blob": "e4870c2a8281938fef41b566f38eb0105d0e884c",
+          "ref": "6c879a6bc419f7b067db2d9488d90933d18d3cb6"
+        },
+        {
+          "path": "METHOD.md",
+          "blob": "f9a7d5769e1cc7ee7bdd54094432786b01344573",
+          "ref": "6c879a6bc419f7b067db2d9488d90933d18d3cb6"
+        },
+        {
+          "path": "README.md",
+          "blob": "77db50ee17c9a8c518742535b611a8210f09abb3",
+          "ref": "6c879a6bc419f7b067db2d9488d90933d18d3cb6"
+        },
+        {
+          "path": "stack.md",
+          "blob": "d4afca4b95e365d2b60c2dd6cdcc0bdb5694da0a",
+          "ref": "6c879a6bc419f7b067db2d9488d90933d18d3cb6"
+        },
+        {
+          "path": "docs/AGENT-MANUAL.md",
+          "blob": "c2539de5ffc68f0dc45964bc920022b8f3c19526",
+          "ref": "6c879a6bc419f7b067db2d9488d90933d18d3cb6"
+        },
+        {
+          "path": "docs/CHAT-NORMAL.md",
+          "blob": "7d4bcd28c53a075782463c972aa5c2589c360112",
+          "ref": "6c879a6bc419f7b067db2d9488d90933d18d3cb6"
+        },
+        {
+          "path": "docs/SECURITY.md",
+          "blob": "c6c8adbac6d21e2bb362a39def922a6aeda514b9",
+          "ref": "6c879a6bc419f7b067db2d9488d90933d18d3cb6"
+        },
+        {
+          "path": "docs/CONTEXT.md",
+          "blob": "5740fd8005ed5ed244f420e1484efa96dd21da9f",
+          "ref": "6c879a6bc419f7b067db2d9488d90933d18d3cb6"
+        },
+        {
+          "path": "docs/QUALITY.md",
+          "blob": "55adb77ed7a39eb5338be6c91ac3df43d4eb9764",
+          "ref": "6c879a6bc419f7b067db2d9488d90933d18d3cb6"
+        },
+        {
+          "path": "docs/INTEGRATION-MAP.md",
+          "blob": "96cd158096bd0dd652e392b2cb3f2b8a51e92c05",
+          "ref": "6c879a6bc419f7b067db2d9488d90933d18d3cb6"
+        }
+      ],
+      "gates": [
+        {
+          "id": "objective",
+          "status": "NOT_RUN",
+          "note": "Sem atribuição de PASS por leitura; evidência de execução deve ser registrada separadamente."
+        },
+        {
+          "id": "scope",
+          "status": "NOT_RUN",
+          "note": "Sem atribuição de PASS por leitura; evidência de execução deve ser registrada separadamente."
+        },
+        {
+          "id": "safety",
+          "status": "NOT_RUN",
+          "note": "Sem atribuição de PASS por leitura; evidência de execução deve ser registrada separadamente."
+        }
+      ]
+    },
+    {
+      "id": "GITHUB",
+      "classification": "INEGOCIAVEL_CONDICIONAL",
+      "active": true,
+      "reason": "Escopo R14: produto existente, interface, segurança, GitHub, portfólio, contratos HTTP e release Cloudflare.",
+      "docs": [
+        {
+          "path": "github/README.md",
+          "blob": "e0d964870b2282a666efd001c85bddbe48904589",
+          "ref": "6c879a6bc419f7b067db2d9488d90933d18d3cb6"
+        },
+        {
+          "path": "github/TRIAGE.md",
+          "blob": "d6f9dba0e73b43c2721a0ed16bb6bc6de614acd3",
+          "ref": "6c879a6bc419f7b067db2d9488d90933d18d3cb6"
+        },
+        {
+          "path": "github/CLOSURE-GATES.md",
+          "blob": "bdd2799b83a86148330b9a402b60c7eaa8ab6c77",
+          "ref": "6c879a6bc419f7b067db2d9488d90933d18d3cb6"
+        },
+        {
+          "path": "skills/github-governance/SKILL.md",
+          "blob": "4cb921d4bf6f9d762fe568be5250b62fc7828b8e",
+          "ref": "6c879a6bc419f7b067db2d9488d90933d18d3cb6"
+        }
+      ],
+      "gates": [
+        {
+          "id": "intake",
+          "status": "NOT_RUN",
+          "note": "Sem atribuição de PASS por leitura; evidência de execução deve ser registrada separadamente."
+        },
+        {
+          "id": "reconcile",
+          "status": "NOT_RUN",
+          "note": "Sem atribuição de PASS por leitura; evidência de execução deve ser registrada separadamente."
+        }
+      ]
+    },
+    {
+      "id": "ORCHESTRATOR",
+      "classification": "INEGOCIAVEL_GLOBAL",
+      "active": true,
+      "reason": "Global",
+      "docs": [
+        {
+          "path": "orchestrator/SESSION-ORCHESTRATOR.md",
+          "blob": "2dcf1301854b8235906801db459be4e2f2a81682",
+          "ref": "6c879a6bc419f7b067db2d9488d90933d18d3cb6"
+        },
+        {
+          "path": "checkpoint/README.md",
+          "blob": "4aebbefd3260687bf5cdc76baf32d0bf73e9e50b",
+          "ref": "6c879a6bc419f7b067db2d9488d90933d18d3cb6"
+        },
+        {
+          "path": "checkpoint/RESUME.md",
+          "blob": "16fb0a787d21114a216870cbb196e2136a888eb9",
+          "ref": "6c879a6bc419f7b067db2d9488d90933d18d3cb6"
+        },
+        {
+          "path": "checkpoint/WHEN-TO-SAVE.md",
+          "blob": "11e2e243685e71f4f3ceefb02d36e19f0a7d877f",
+          "ref": "6c879a6bc419f7b067db2d9488d90933d18d3cb6"
+        },
+        {
+          "path": "skills/orchestrator/SKILL.md",
+          "blob": "157c12ed2ec2c3083d8840d3530b89755c9bacf0",
+          "ref": "6c879a6bc419f7b067db2d9488d90933d18d3cb6"
+        },
+        {
+          "path": "skills/checkpoint/SKILL.md",
+          "blob": "1c72b77703caa9a20862f214ab8a3b99b49d9c1e",
+          "ref": "6c879a6bc419f7b067db2d9488d90933d18d3cb6"
+        }
+      ],
+      "gates": [
+        {
+          "id": "baseline",
+          "status": "NOT_RUN",
+          "note": "Sem atribuição de PASS por leitura; evidência de execução deve ser registrada separadamente."
+        },
+        {
+          "id": "checkpoint",
+          "status": "NOT_RUN",
+          "note": "Sem atribuição de PASS por leitura; evidência de execução deve ser registrada separadamente."
+        }
+      ]
+    },
+    {
+      "id": "ANTI_LOOP",
+      "classification": "INEGOCIAVEL_GLOBAL",
+      "active": true,
+      "reason": "Global",
+      "docs": [
+        {
+          "path": "anti-loop/README.md",
+          "blob": "0dd9ee1a05f99c4728b6e8b8cacbfe18a556ecc7",
+          "ref": "6c879a6bc419f7b067db2d9488d90933d18d3cb6"
+        },
+        {
+          "path": "anti-loop/STOP-RULES.md",
+          "blob": "8edf1e9d4fb33bd8ebea22995c7c8bf700a048e0",
+          "ref": "6c879a6bc419f7b067db2d9488d90933d18d3cb6"
+        },
+        {
+          "path": "anti-loop/TEST-BUDGET.md",
+          "blob": "6ec609a9d6b21e888a4d798bc2cfea311cd90905",
+          "ref": "6c879a6bc419f7b067db2d9488d90933d18d3cb6"
+        },
+        {
+          "path": "anti-loop/REGRESSION-LEDGER.md",
+          "blob": "55b9034b208c176b27a907cb42ef335f060a5696",
+          "ref": "6c879a6bc419f7b067db2d9488d90933d18d3cb6"
+        }
+      ],
+      "gates": [
+        {
+          "id": "stop_budget",
+          "status": "NOT_RUN",
+          "note": "Sem atribuição de PASS por leitura; evidência de execução deve ser registrada separadamente."
+        }
+      ]
+    },
+    {
+      "id": "ANTI_VIBE",
+      "classification": "INEGOCIAVEL_GLOBAL",
+      "active": true,
+      "reason": "Global",
+      "docs": [
+        {
+          "path": "antivibecoding/README.md",
+          "blob": "91097e7aef4568df2c6891449dc0becb9678e8e1",
+          "ref": "6c879a6bc419f7b067db2d9488d90933d18d3cb6"
+        },
+        {
+          "path": "antivibecoding/PROTOCOLS.md",
+          "blob": "470152110e53dafb61344e2ba657f43a69373ae6",
+          "ref": "6c879a6bc419f7b067db2d9488d90933d18d3cb6"
+        },
+        {
+          "path": "antivibecoding/GATES.md",
+          "blob": "ebd70ff670e0498a5c6e7391f63be0812bd0cb27",
+          "ref": "6c879a6bc419f7b067db2d9488d90933d18d3cb6"
+        },
+        {
+          "path": "antivibecoding/RESEARCH-CADENCE.md",
+          "blob": "e4945e10872a7e876da108f19fc622cb83af4ead",
+          "ref": "6c879a6bc419f7b067db2d9488d90933d18d3cb6"
+        },
+        {
+          "path": "antivibecoding/THREAT-MODEL.md",
+          "blob": "acfe8c2c66e963b697d7e2f48859730f0e08e7dd",
+          "ref": "6c879a6bc419f7b067db2d9488d90933d18d3cb6"
+        },
+        {
+          "path": "antivibecoding/AUDIT-TEMPLATE.md",
+          "blob": "6542ae4b8b06b17daa335a9d6f03a3a55f873083",
+          "ref": "6c879a6bc419f7b067db2d9488d90933d18d3cb6"
+        },
+        {
+          "path": "antivibecoding/SOURCES.md",
+          "blob": "86de068885951b5064dcc582a5aeca9a2fba3b74",
+          "ref": "6c879a6bc419f7b067db2d9488d90933d18d3cb6"
+        },
+        {
+          "path": "antivibecoding/SECURITY-TESTS-14.md",
+          "blob": "86b4e8706d9f2d409570ee9529c03216b3f39dbe",
+          "ref": "6c879a6bc419f7b067db2d9488d90933d18d3cb6"
+        }
+      ],
+      "gates": [
+        {
+          "id": "risk",
+          "status": "NOT_RUN",
+          "note": "Sem atribuição de PASS por leitura; evidência de execução deve ser registrada separadamente."
+        },
+        {
+          "id": "verification",
+          "status": "NOT_RUN",
+          "note": "Sem atribuição de PASS por leitura; evidência de execução deve ser registrada separadamente."
+        },
+        {
+          "id": "avt14",
+          "status": "NOT_RUN",
+          "note": "Sem atribuição de PASS por leitura; evidência de execução deve ser registrada separadamente."
+        }
+      ]
+    },
+    {
+      "id": "AP",
+      "classification": "INEGOCIAVEL_GLOBAL",
+      "active": true,
+      "reason": "Global",
+      "docs": [
+        {
+          "path": "anti-preguica/README.md",
+          "blob": "ac7e8865b352fbfe1e7ebbf83275467473d85445",
+          "ref": "6c879a6bc419f7b067db2d9488d90933d18d3cb6"
+        },
+        {
+          "path": "anti-preguica/RESEARCH.md",
+          "blob": "bc6efc08c4c0e2e5cf3af3580be27d5a44a13e7e",
+          "ref": "6c879a6bc419f7b067db2d9488d90933d18d3cb6"
+        }
+      ],
+      "gates": [
+        {
+          "id": "AP-G0",
+          "status": "NOT_RUN",
+          "note": "Sem atribuição de PASS por leitura; evidência de execução deve ser registrada separadamente."
+        },
+        {
+          "id": "AP-G1",
+          "status": "NOT_RUN",
+          "note": "Sem atribuição de PASS por leitura; evidência de execução deve ser registrada separadamente."
+        },
+        {
+          "id": "AP-G2",
+          "status": "NOT_RUN",
+          "note": "Sem atribuição de PASS por leitura; evidência de execução deve ser registrada separadamente."
+        }
+      ]
+    },
+    {
+      "id": "PRV",
+      "classification": "INEGOCIAVEL_GLOBAL",
+      "active": true,
+      "reason": "Global",
+      "docs": [
+        {
+          "path": "proatividade/README.md",
+          "blob": "b53306457b2bd432f4aafaa945eb88d13ba90243",
+          "ref": "6c879a6bc419f7b067db2d9488d90933d18d3cb6"
+        },
+        {
+          "path": "proatividade/RESEARCH.md",
+          "blob": "8a93709027467ca6c560c55f546a1f2b3c633586",
+          "ref": "6c879a6bc419f7b067db2d9488d90933d18d3cb6"
+        },
+        {
+          "path": "demos/COMMERCIAL-PARITY.md",
+          "blob": "1e5ec31abdedbcdd0fe5610c752f3befdcdac273",
+          "ref": "6c879a6bc419f7b067db2d9488d90933d18d3cb6"
+        }
+      ],
+      "gates": [
+        {
+          "id": "PRV-G0",
+          "status": "NOT_RUN",
+          "note": "Sem atribuição de PASS por leitura; evidência de execução deve ser registrada separadamente."
+        },
+        {
+          "id": "PRV-G1",
+          "status": "NOT_RUN",
+          "note": "Sem atribuição de PASS por leitura; evidência de execução deve ser registrada separadamente."
+        },
+        {
+          "id": "PRV-G2",
+          "status": "NOT_RUN",
+          "note": "Sem atribuição de PASS por leitura; evidência de execução deve ser registrada separadamente."
+        }
+      ]
+    },
+    {
+      "id": "CR",
+      "classification": "INEGOCIAVEL_GLOBAL",
+      "active": true,
+      "reason": "Global",
+      "docs": [
+        {
+          "path": "criatividade/README.md",
+          "blob": "d2bd822f0b22636c9a008db6b872ed0ea873cf58",
+          "ref": "6c879a6bc419f7b067db2d9488d90933d18d3cb6"
+        },
+        {
+          "path": "criatividade/RESEARCH.md",
+          "blob": "fafe89a7cd17fe6f1c65f3c1b5b820d805972119",
+          "ref": "6c879a6bc419f7b067db2d9488d90933d18d3cb6"
+        }
+      ],
+      "gates": [
+        {
+          "id": "CR-G0",
+          "status": "NOT_RUN",
+          "note": "Sem atribuição de PASS por leitura; evidência de execução deve ser registrada separadamente."
+        },
+        {
+          "id": "CR-G1",
+          "status": "NOT_RUN",
+          "note": "Sem atribuição de PASS por leitura; evidência de execução deve ser registrada separadamente."
+        },
+        {
+          "id": "CR-G2",
+          "status": "NOT_RUN",
+          "note": "Sem atribuição de PASS por leitura; evidência de execução deve ser registrada separadamente."
+        }
+      ]
+    },
+    {
+      "id": "BEYOND",
+      "classification": "INEGOCIAVEL_GLOBAL",
+      "active": true,
+      "reason": "Global",
+      "docs": [
+        {
+          "path": "beyond/README.md",
+          "blob": "6fc1a985cc47c169a4220368c9761973150aa13f",
+          "ref": "6c879a6bc419f7b067db2d9488d90933d18d3cb6"
+        },
+        {
+          "path": "beyond/MEDIA-SVG.md",
+          "blob": "2dc3442b5ad36cf953c250187d1057a7e6236567",
+          "ref": "6c879a6bc419f7b067db2d9488d90933d18d3cb6"
+        },
+        {
+          "path": "beyond/RESEARCH.md",
+          "blob": "5c55576fee1f79ef49aa36cbd188cbbac22bb3c7",
+          "ref": "6c879a6bc419f7b067db2d9488d90933d18d3cb6"
+        }
+      ],
+      "gates": [
+        {
+          "id": "B-G0",
+          "status": "NOT_RUN",
+          "note": "Sem atribuição de PASS por leitura; evidência de execução deve ser registrada separadamente."
+        },
+        {
+          "id": "B-G1",
+          "status": "NOT_RUN",
+          "note": "Sem atribuição de PASS por leitura; evidência de execução deve ser registrada separadamente."
+        },
+        {
+          "id": "B-G2",
+          "status": "NOT_RUN",
+          "note": "Sem atribuição de PASS por leitura; evidência de execução deve ser registrada separadamente."
+        },
+        {
+          "id": "B-G3",
+          "status": "NOT_RUN",
+          "note": "Sem atribuição de PASS por leitura; evidência de execução deve ser registrada separadamente."
+        }
+      ]
+    },
+    {
+      "id": "COMPLIANCE",
+      "classification": "INEGOCIAVEL_GLOBAL",
+      "active": true,
+      "reason": "Global",
+      "docs": [
+        {
+          "path": "compliance/README.md",
+          "blob": "32276d97b38a14f5117d9bb69b737dcc35ad287e",
+          "ref": "6c879a6bc419f7b067db2d9488d90933d18d3cb6"
+        },
+        {
+          "path": "compliance/catalog.json",
+          "blob": "d8130e5c075c80cd62a5b4ae4a85e73dd99131ba",
+          "ref": "6c879a6bc419f7b067db2d9488d90933d18d3cb6"
+        },
+        {
+          "path": "compliance/BOOTSTRAP.md",
+          "blob": "1dc765f8d86897523c10d4a8c68ef0024df66066",
+          "ref": "6c879a6bc419f7b067db2d9488d90933d18d3cb6"
+        }
+      ],
+      "gates": [
+        {
+          "id": "CG0",
+          "status": "NOT_RUN",
+          "note": "Sem atribuição de PASS por leitura; evidência de execução deve ser registrada separadamente."
+        },
+        {
+          "id": "CG1",
+          "status": "NOT_RUN",
+          "note": "Sem atribuição de PASS por leitura; evidência de execução deve ser registrada separadamente."
+        },
+        {
+          "id": "CG2",
+          "status": "NOT_RUN",
+          "note": "Sem atribuição de PASS por leitura; evidência de execução deve ser registrada separadamente."
+        },
+        {
+          "id": "CG3",
+          "status": "NOT_RUN",
+          "note": "Sem atribuição de PASS por leitura; evidência de execução deve ser registrada separadamente."
+        },
+        {
+          "id": "activation",
+          "status": "NOT_RUN",
+          "note": "Sem atribuição de PASS por leitura; evidência de execução deve ser registrada separadamente."
+        }
+      ]
+    },
+    {
+      "id": "ANTI_AI",
+      "classification": "INEGOCIAVEL_GLOBAL",
+      "active": true,
+      "reason": "Global",
+      "docs": [
+        {
+          "path": "anti-ai/README.md",
+          "blob": "846ead1dc85f9b1612169495579f99a173b981d1",
+          "ref": "6c879a6bc419f7b067db2d9488d90933d18d3cb6"
+        },
+        {
+          "path": "anti-ai/GATES.md",
+          "blob": "17fb048d32b8b8630d538f74a6a291b2a311af7e",
+          "ref": "6c879a6bc419f7b067db2d9488d90933d18d3cb6"
+        },
+        {
+          "path": "anti-ai/ANTI-PATTERNS.md",
+          "blob": "7e45e6a447689fd77e9759ad991bf4dfc413e529",
+          "ref": "6c879a6bc419f7b067db2d9488d90933d18d3cb6"
+        },
+        {
+          "path": "skills/anti-ai/SKILL.md",
+          "blob": "67506884444ff9b00573c58cfdb633f6a99f0b9d",
+          "ref": "6c879a6bc419f7b067db2d9488d90933d18d3cb6"
+        },
+        {
+          "path": "anti-ai/REVIEW-TEMPLATE.md",
+          "blob": "a5d3ed668ef3142dc236506d3be44b69f3c1562e",
+          "ref": "6c879a6bc419f7b067db2d9488d90933d18d3cb6"
+        }
+      ],
+      "gates": [
+        {
+          "id": "quality_review",
+          "status": "NOT_RUN",
+          "note": "Sem atribuição de PASS por leitura; evidência de execução deve ser registrada separadamente."
+        }
+      ]
+    },
+    {
+      "id": "QA",
+      "classification": "INEGOCIAVEL_CONDICIONAL",
+      "active": true,
+      "reason": "Escopo R14: produto existente, interface, segurança, GitHub, portfólio, contratos HTTP e release Cloudflare.",
+      "docs": [
+        {
+          "path": "qa/README.md",
+          "blob": "2670872c7f3a06ead626076a1336aef720022d9c",
+          "ref": "6c879a6bc419f7b067db2d9488d90933d18d3cb6"
+        },
+        {
+          "path": "qa/TEST-CATALOG.md",
+          "blob": "bd856a6187821be1cfe447260beaa96795b1cd21",
+          "ref": "6c879a6bc419f7b067db2d9488d90933d18d3cb6"
+        },
+        {
+          "path": "qa/ORGANIZATION.md",
+          "blob": "d8199677a7304a088e05a8a49b949dd117a78072",
+          "ref": "6c879a6bc419f7b067db2d9488d90933d18d3cb6"
+        },
+        {
+          "path": "qa/RUNBOOK.md",
+          "blob": "80142ed587e777f1c0f01e1c008498300547ab94",
+          "ref": "6c879a6bc419f7b067db2d9488d90933d18d3cb6"
+        },
+        {
+          "path": "qa/EVIDENCE.md",
+          "blob": "9ea8ab77d411d10b3b1fbbe51d41874c1f0c367e",
+          "ref": "6c879a6bc419f7b067db2d9488d90933d18d3cb6"
+        },
+        {
+          "path": "qa/EXECUTORS.md",
+          "blob": "dcbcd98e2bfdde5e69d621d8c327d7952dc51b43",
+          "ref": "6c879a6bc419f7b067db2d9488d90933d18d3cb6"
+        },
+        {
+          "path": "qa/VISUAL-QA.md",
+          "blob": "5829d8b13e09253701869a60cf3c9b91562b285f",
+          "ref": "6c879a6bc419f7b067db2d9488d90933d18d3cb6"
+        }
+      ],
+      "gates": [
+        {
+          "id": "runtime",
+          "status": "NOT_RUN",
+          "note": "Sem atribuição de PASS por leitura; evidência de execução deve ser registrada separadamente."
+        },
+        {
+          "id": "evidence",
+          "status": "NOT_RUN",
+          "note": "Sem atribuição de PASS por leitura; evidência de execução deve ser registrada separadamente."
+        }
+      ]
+    },
+    {
+      "id": "DESIGN",
+      "classification": "INEGOCIAVEL_CONDICIONAL",
+      "active": true,
+      "reason": "Escopo R14: produto existente, interface, segurança, GitHub, portfólio, contratos HTTP e release Cloudflare.",
+      "docs": [
+        {
+          "path": "skills/design/SKILL.md",
+          "blob": "4b4ac599b82c69866af91a00c5556b7ec574ab02",
+          "ref": "6c879a6bc419f7b067db2d9488d90933d18d3cb6"
+        },
+        {
+          "path": "docs/DESIGN-QUALITY.md",
+          "blob": "38b56938bd34386707b947d1a14936e0c7b4e361",
+          "ref": "6c879a6bc419f7b067db2d9488d90933d18d3cb6"
+        },
+        {
+          "path": "brand/README.md",
+          "blob": "8be02e5e449a267a4e8fd7e5e86e789906de5fc5",
+          "ref": "6c879a6bc419f7b067db2d9488d90933d18d3cb6"
+        },
+        {
+          "path": "brand/assinatura-rfb.svg",
+          "blob": "7238d443c37e57ba4dfb3db4bf333e1a929a309f",
+          "ref": "6c879a6bc419f7b067db2d9488d90933d18d3cb6"
+        },
+        {
+          "path": "beyond/MEDIA-SVG.md",
+          "blob": "2dc3442b5ad36cf953c250187d1057a7e6236567",
+          "ref": "6c879a6bc419f7b067db2d9488d90933d18d3cb6"
+        },
+        {
+          "path": "qa/VISUAL-QA.md",
+          "blob": "5829d8b13e09253701869a60cf3c9b91562b285f",
+          "ref": "6c879a6bc419f7b067db2d9488d90933d18d3cb6"
+        },
+        {
+          "path": "qa/VISUAL-SELF-CORRECTION.md",
+          "blob": "cd3a5e10f05c092c9b91734a24c9ef3c45d26ad1",
+          "ref": "6c879a6bc419f7b067db2d9488d90933d18d3cb6"
+        }
+      ],
+      "gates": [
+        {
+          "id": "assets",
+          "status": "NOT_RUN",
+          "note": "Sem atribuição de PASS por leitura; evidência de execução deve ser registrada separadamente."
+        },
+        {
+          "id": "svg",
+          "status": "NOT_RUN",
+          "note": "Sem atribuição de PASS por leitura; evidência de execução deve ser registrada separadamente."
+        },
+        {
+          "id": "visual",
+          "status": "NOT_RUN",
+          "note": "Sem atribuição de PASS por leitura; evidência de execução deve ser registrada separadamente."
+        },
+        {
+          "id": "visual_quality",
+          "status": "NOT_RUN",
+          "note": "Sem atribuição de PASS por leitura; evidência de execução deve ser registrada separadamente."
+        },
+        {
+          "id": "visual_self_correction",
+          "status": "NOT_RUN",
+          "note": "Sem atribuição de PASS por leitura; evidência de execução deve ser registrada separadamente."
+        }
+      ]
+    },
+    {
+      "id": "DEMOS",
+      "classification": "INEGOCIAVEL_CONDICIONAL",
+      "active": false,
+      "reason": "Portfólio institucional; nenhuma demo de lead criada, exemplos ilustrativos removidos.",
+      "docs": [],
+      "gates": [
+        {
+          "id": "parity",
+          "status": "NOT_RUN",
+          "note": "Sem atribuição de PASS por leitura; evidência de execução deve ser registrada separadamente."
+        },
+        {
+          "id": "v7",
+          "status": "NOT_RUN",
+          "note": "Sem atribuição de PASS por leitura; evidência de execução deve ser registrada separadamente."
+        },
+        {
+          "id": "delivery",
+          "status": "NOT_RUN",
+          "note": "Sem atribuição de PASS por leitura; evidência de execução deve ser registrada separadamente."
+        },
+        {
+          "id": "realistic_content",
+          "status": "NOT_RUN",
+          "note": "Sem atribuição de PASS por leitura; evidência de execução deve ser registrada separadamente."
+        },
+        {
+          "id": "visual_quality",
+          "status": "NOT_RUN",
+          "note": "Sem atribuição de PASS por leitura; evidência de execução deve ser registrada separadamente."
+        },
+        {
+          "id": "visual_self_correction",
+          "status": "NOT_RUN",
+          "note": "Sem atribuição de PASS por leitura; evidência de execução deve ser registrada separadamente."
+        }
+      ]
+    },
+    {
+      "id": "HUMAN",
+      "classification": "INEGOCIAVEL_CONDICIONAL",
+      "active": false,
+      "reason": "Sem prospecção, negociação ou envio.",
+      "docs": [],
+      "gates": [
+        {
+          "id": "lead_context",
+          "status": "NOT_RUN",
+          "note": "Sem atribuição de PASS por leitura; evidência de execução deve ser registrada separadamente."
+        },
+        {
+          "id": "ethical_contact",
+          "status": "NOT_RUN",
+          "note": "Sem atribuição de PASS por leitura; evidência de execução deve ser registrada separadamente."
+        }
+      ]
+    },
+    {
+      "id": "MYOWN",
+      "classification": "INEGOCIAVEL_CONDICIONAL",
+      "active": false,
+      "reason": "Método é fonte de leitura; alvo é Nexus7.",
+      "docs": [],
+      "gates": [
+        {
+          "id": "baseline",
+          "status": "NOT_RUN",
+          "note": "Sem atribuição de PASS por leitura; evidência de execução deve ser registrada separadamente."
+        },
+        {
+          "id": "evaluation",
+          "status": "NOT_RUN",
+          "note": "Sem atribuição de PASS por leitura; evidência de execução deve ser registrada separadamente."
+        }
+      ]
+    },
+    {
+      "id": "PORTFOLIO",
+      "classification": "INEGOCIAVEL_CONDICIONAL",
+      "active": true,
+      "reason": "Escopo R14: produto existente, interface, segurança, GitHub, portfólio, contratos HTTP e release Cloudflare.",
+      "docs": [
+        {
+          "path": "portfolio/README.md",
+          "blob": "f07d0019ad822a96a84b71bb037d6edad8171eaa",
+          "ref": "6c879a6bc419f7b067db2d9488d90933d18d3cb6"
+        },
+        {
+          "path": "portfolio/INDICE-14-PROJETOS.md",
+          "blob": "bee14351fc67c602587c299656d6e55b9742b032",
+          "ref": "6c879a6bc419f7b067db2d9488d90933d18d3cb6"
+        },
+        {
+          "path": "portfolio/STATE.json",
+          "blob": "2fdaab2d24c5fc20f6fd741ad8a0648463d59d60",
+          "ref": "6c879a6bc419f7b067db2d9488d90933d18d3cb6"
+        },
+        {
+          "path": "portfolio/README-PROTOCOL.md",
+          "blob": "ebee14531c149454bc57d4af0f1075bb34cdc916",
+          "ref": "6c879a6bc419f7b067db2d9488d90933d18d3cb6"
+        }
+      ],
+      "gates": [
+        {
+          "id": "project_evidence",
+          "status": "NOT_RUN",
+          "note": "Sem atribuição de PASS por leitura; evidência de execução deve ser registrada separadamente."
+        }
+      ]
+    },
+    {
+      "id": "STARTER",
+      "classification": "INEGOCIAVEL_CONDICIONAL",
+      "active": false,
+      "reason": "Produto existente, sem starter pack.",
+      "docs": [],
+      "gates": [
+        {
+          "id": "starter_acceptance",
+          "status": "NOT_RUN",
+          "note": "Sem atribuição de PASS por leitura; evidência de execução deve ser registrada separadamente."
+        }
+      ]
+    },
+    {
+      "id": "CODEX_PC",
+      "classification": "INEGOCIAVEL_CONDICIONAL",
+      "active": false,
+      "reason": "Chat Normal com MCPs, sem transferência a Codex PC.",
+      "docs": [],
+      "gates": [
+        {
+          "id": "handoff",
+          "status": "NOT_RUN",
+          "note": "Sem atribuição de PASS por leitura; evidência de execução deve ser registrada separadamente."
+        }
+      ]
+    },
+    {
+      "id": "INITIAL_DEVELOPMENT",
+      "classification": "INEGOCIAVEL_CONDICIONAL",
+      "active": false,
+      "reason": "Evolução de site existente.",
+      "docs": [],
+      "gates": [
+        {
+          "id": "skill_acceptance",
+          "status": "NOT_RUN",
+          "note": "Sem atribuição de PASS por leitura; evidência de execução deve ser registrada separadamente."
+        }
+      ]
+    },
+    {
+      "id": "DEVELOPMENT",
+      "classification": "INEGOCIAVEL_CONDICIONAL",
+      "active": true,
+      "reason": "Escopo R14: produto existente, interface, segurança, GitHub, portfólio, contratos HTTP e release Cloudflare.",
+      "docs": [
+        {
+          "path": "skills/development/SKILL.md",
+          "blob": "05b75d4fd38c6dae93095f461eb878ce3cb44f80",
+          "ref": "6c879a6bc419f7b067db2d9488d90933d18d3cb6"
+        }
+      ],
+      "gates": [
+        {
+          "id": "skill_acceptance",
+          "status": "NOT_RUN",
+          "note": "Sem atribuição de PASS por leitura; evidência de execução deve ser registrada separadamente."
+        }
+      ]
+    },
+    {
+      "id": "AUDIT",
+      "classification": "INEGOCIAVEL_CONDICIONAL",
+      "active": true,
+      "reason": "Escopo R14: produto existente, interface, segurança, GitHub, portfólio, contratos HTTP e release Cloudflare.",
+      "docs": [
+        {
+          "path": "skills/audit/SKILL.md",
+          "blob": "4a36cc13b90ae9a3baea8acb29b694a79b654b8c",
+          "ref": "6c879a6bc419f7b067db2d9488d90933d18d3cb6"
+        }
+      ],
+      "gates": [
+        {
+          "id": "skill_acceptance",
+          "status": "NOT_RUN",
+          "note": "Sem atribuição de PASS por leitura; evidência de execução deve ser registrada separadamente."
+        }
+      ]
+    },
+    {
+      "id": "PAYMENTS",
+      "classification": "INEGOCIAVEL_CONDICIONAL",
+      "active": false,
+      "reason": "Sem checkout ou cobrança.",
+      "docs": [],
+      "gates": [
+        {
+          "id": "skill_acceptance",
+          "status": "NOT_RUN",
+          "note": "Sem atribuição de PASS por leitura; evidência de execução deve ser registrada separadamente."
+        }
+      ]
+    },
+    {
+      "id": "INTEGRATIONS",
+      "classification": "INEGOCIAVEL_CONDICIONAL",
+      "active": true,
+      "reason": "Escopo R14: produto existente, interface, segurança, GitHub, portfólio, contratos HTTP e release Cloudflare.",
+      "docs": [
+        {
+          "path": "skills/integrations/SKILL.md",
+          "blob": "a164c580bd7c3871813d90f195fb9f0bbb4838bb",
+          "ref": "6c879a6bc419f7b067db2d9488d90933d18d3cb6"
+        }
+      ],
+      "gates": [
+        {
+          "id": "skill_acceptance",
+          "status": "NOT_RUN",
+          "note": "Sem atribuição de PASS por leitura; evidência de execução deve ser registrada separadamente."
+        }
+      ]
+    },
+    {
+      "id": "API_DEVELOPMENT",
+      "classification": "INEGOCIAVEL_CONDICIONAL",
+      "active": false,
+      "reason": "Não criar API de negócio nova; rotas HTTP existentes preservadas.",
+      "docs": [],
+      "gates": [
+        {
+          "id": "skill_acceptance",
+          "status": "NOT_RUN",
+          "note": "Sem atribuição de PASS por leitura; evidência de execução deve ser registrada separadamente."
+        }
+      ]
+    },
+    {
+      "id": "API_CONTRACTS",
+      "classification": "INEGOCIAVEL_CONDICIONAL",
+      "active": true,
+      "reason": "Escopo R14: produto existente, interface, segurança, GitHub, portfólio, contratos HTTP e release Cloudflare.",
+      "docs": [
+        {
+          "path": "skills/api-contracts/SKILL.md",
+          "blob": "c25e53ea08b373f7a0f86ec28e2db45d265c0b7d",
+          "ref": "6c879a6bc419f7b067db2d9488d90933d18d3cb6"
+        }
+      ],
+      "gates": [
+        {
+          "id": "skill_acceptance",
+          "status": "NOT_RUN",
+          "note": "Sem atribuição de PASS por leitura; evidência de execução deve ser registrada separadamente."
+        }
+      ]
+    },
+    {
+      "id": "ALTERNATIVES",
+      "classification": "INEGOCIAVEL_CONDICIONAL",
+      "active": true,
+      "reason": "Escopo R14: produto existente, interface, segurança, GitHub, portfólio, contratos HTTP e release Cloudflare.",
+      "docs": [
+        {
+          "path": "skills/alternatives/SKILL.md",
+          "blob": "d9be056b1a4d618526669e7992fa94fead3207af",
+          "ref": "6c879a6bc419f7b067db2d9488d90933d18d3cb6"
+        },
+        {
+          "path": "alternatives/README.md",
+          "blob": "48252b819a1ddd1dd7dfa93aff8f779eeed80f85",
+          "ref": "6c879a6bc419f7b067db2d9488d90933d18d3cb6"
+        }
+      ],
+      "gates": [
+        {
+          "id": "skill_acceptance",
+          "status": "NOT_RUN",
+          "note": "Sem atribuição de PASS por leitura; evidência de execução deve ser registrada separadamente."
+        }
+      ]
+    },
+    {
+      "id": "CLOUDFLARE_INTEGRATION",
+      "classification": "INEGOCIAVEL_CONDICIONAL",
+      "active": true,
+      "reason": "Escopo R14: produto existente, interface, segurança, GitHub, portfólio, contratos HTTP e release Cloudflare.",
+      "docs": [
+        {
+          "path": "skills/cloudflare-integration/SKILL.md",
+          "blob": "4d497c94348243e658c2b7675f5d86892e97aa7e",
+          "ref": "6c879a6bc419f7b067db2d9488d90933d18d3cb6"
+        }
+      ],
+      "gates": [
+        {
+          "id": "skill_acceptance",
+          "status": "NOT_RUN",
+          "note": "Sem atribuição de PASS por leitura; evidência de execução deve ser registrada separadamente."
+        }
+      ]
+    },
+    {
+      "id": "FULL_SYSTEM_LIFECYCLE",
+      "classification": "INEGOCIAVEL_GLOBAL",
+      "active": true,
+      "reason": "Global",
+      "docs": [
+        {
+          "path": "lifecycle/README.md",
+          "blob": "79d86ed5a02d17d0531db4cde9bce3ab417c0cb1",
+          "ref": "6c879a6bc419f7b067db2d9488d90933d18d3cb6"
+        },
+        {
+          "path": "lifecycle/catalog.json",
+          "blob": "c146c2913bbcc718f645e7b9eb8767151c59f948",
+          "ref": "6c879a6bc419f7b067db2d9488d90933d18d3cb6"
+        },
+        {
+          "path": "lifecycle/RFB-INTEGRATION.md",
+          "blob": "a9c6a63ffe8bae2701f8b2bcbb224fee080dd861",
+          "ref": "6c879a6bc419f7b067db2d9488d90933d18d3cb6"
+        }
+      ],
+      "gates": [
+        {
+          "id": "inventory",
+          "status": "NOT_RUN",
+          "note": "Sem atribuição de PASS por leitura; evidência de execução deve ser registrada separadamente."
+        },
+        {
+          "id": "execution",
+          "status": "NOT_RUN",
+          "note": "Sem atribuição de PASS por leitura; evidência de execução deve ser registrada separadamente."
+        },
+        {
+          "id": "promotion",
+          "status": "NOT_RUN",
+          "note": "Sem atribuição de PASS por leitura; evidência de execução deve ser registrada separadamente."
+        },
+        {
+          "id": "final",
+          "status": "NOT_RUN",
+          "note": "Sem atribuição de PASS por leitura; evidência de execução deve ser registrada separadamente."
+        }
+      ]
+    },
+    {
+      "id": "TRIPLE_VERIFICATION",
+      "classification": "INEGOCIAVEL_GLOBAL",
+      "active": true,
+      "reason": "Global",
+      "docs": [
+        {
+          "path": "qa/TRIPLE-VERIFICATION.md",
+          "blob": "33549352b7cc2a90265bf41daaeb929e2805875d",
+          "ref": "6c879a6bc419f7b067db2d9488d90933d18d3cb6"
+        }
+      ],
+      "gates": [
+        {
+          "id": "TV-G0",
+          "status": "NOT_RUN",
+          "note": "Sem atribuição de PASS por leitura; evidência de execução deve ser registrada separadamente."
+        },
+        {
+          "id": "TV-G1",
+          "status": "NOT_RUN",
+          "note": "Sem atribuição de PASS por leitura; evidência de execução deve ser registrada separadamente."
+        },
+        {
+          "id": "TV-G2",
+          "status": "NOT_RUN",
+          "note": "Sem atribuição de PASS por leitura; evidência de execução deve ser registrada separadamente."
+        },
+        {
+          "id": "TV-G3",
+          "status": "NOT_RUN",
+          "note": "Sem atribuição de PASS por leitura; evidência de execução deve ser registrada separadamente."
+        }
+      ]
+    },
+    {
+      "id": "COMMERCIAL_STRICT",
+      "classification": "INEGOCIAVEL_CONDICIONAL",
+      "active": true,
+      "reason": "Escopo R14: produto existente, interface, segurança, GitHub, portfólio, contratos HTTP e release Cloudflare.",
+      "docs": [
+        {
+          "path": "docs/COMMERCIAL-DEMO-AND-EVOLVE.md",
+          "blob": "ec138fbdda6eae8de51c09e23bb589a1e325628f",
+          "ref": "6c879a6bc419f7b067db2d9488d90933d18d3cb6"
+        },
+        {
+          "path": "commercial/README.md",
+          "blob": "25d13e52f630445492a53e67ffc6784766caa0f7",
+          "ref": "6c879a6bc419f7b067db2d9488d90933d18d3cb6"
+        },
+        {
+          "path": "demos/COMMERCIAL-PARITY.md",
+          "blob": "1e5ec31abdedbcdd0fe5610c752f3befdcdac273",
+          "ref": "6c879a6bc419f7b067db2d9488d90933d18d3cb6"
+        }
+      ],
+      "gates": [
+        {
+          "id": "scope_acceptance",
+          "status": "NOT_RUN",
+          "note": "Sem atribuição de PASS por leitura; evidência de execução deve ser registrada separadamente."
+        },
+        {
+          "id": "research_relevance",
+          "status": "NOT_RUN",
+          "note": "Sem atribuição de PASS por leitura; evidência de execução deve ser registrada separadamente."
+        },
+        {
+          "id": "brand_and_strategy_parity",
+          "status": "NOT_RUN",
+          "note": "Sem atribuição de PASS por leitura; evidência de execução deve ser registrada separadamente."
+        },
+        {
+          "id": "autonomy",
+          "status": "NOT_RUN",
+          "note": "Sem atribuição de PASS por leitura; evidência de execução deve ser registrada separadamente."
+        }
+      ]
+    }
+  ],
+  "candidate": [
+    {
+      "pr": 17,
+      "head": "6f7b3e6249bbac7a7c7d020d06bd076f4564f78c",
+      "docs": [
+        {
+          "path": "demos/REACT-BITS.md",
+          "blob": "dd6d7872a6f581f2b4310f275dd2a20442b594ec"
+        },
+        {
+          "path": "compliance/catalog.json",
+          "blob": "118b92943b6b0ef6bec6b8892c7375bddb15617d"
+        },
+        {
+          "path": "demos/README.md",
+          "blob": "1bd5a5894c67e07c1d761abc5292d64d71b4271a"
+        },
+        {
+          "path": "skills/demos/SKILL.md",
+          "blob": "5f158280b05ea924588584e47198acdd3c0e862b"
+        }
+      ]
+    },
+    {
+      "pr": 21,
+      "head": "b32d0f5088f6b7b8f3ac661d7e6c7f9120d07d8f",
+      "docs": [
+        {
+          "path": "docs/MOTION-DESIGN.md",
+          "blob": "6988c0be98592d13deda33ffc853dd58856b9349"
+        },
+        {
+          "path": "qa/VISUAL-QA.md",
+          "blob": "c246732ba1bc1acf420265500de5867a2eb9ebcd"
+        },
+        {
+          "path": "skills/design/SKILL.md",
+          "blob": "0e84c217f5b352259dc4c444dc5a75135f5f0fc1"
+        },
+        {
+          "path": "compliance/catalog.json",
+          "blob": "bbc7264d98322d7fd68aa8236871c9edd0ec9a88"
+        }
+      ]
+    },
+    {
+      "pr": 22,
+      "head": "4fff8fcb2625b95e45b8e159899d383749c73149",
+      "docs": [
+        {
+          "path": "docs/DESIGN-INTELLIGENCE.md",
+          "blob": "2ba8bc34c4bb5cf794e2bc20422d6b9d75b17c76"
+        },
+        {
+          "path": "docs/UX-INTERACTION-STANDARD.md",
+          "blob": "ab3e79a05660eb6cfb3966ba539ff984be81d34a"
+        },
+        {
+          "path": "docs/DESIGN-QUALITY.md",
+          "blob": "0c8d4ab223317387a73d2f86e9d3bf4481f7974d"
+        },
+        {
+          "path": "docs/SECURITY.md",
+          "blob": "92532f37f8227b1dd803ff9243256e8786254c57"
+        },
+        {
+          "path": "skills/anti-ai/SKILL.md",
+          "blob": "8d38c2beae7f9be78a36bc519838677687ea01b7"
+        },
+        {
+          "path": "compliance/catalog.json",
+          "blob": "88c89c696ea6346050bf39e95eaab1d960532424"
+        }
+      ]
+    }
+  ],
+  "automatedCheck": "NOT_RUN",
+  "note": "Índice dos documentos e SHAs consultados no trabalho; não equivale a recibo de leitura integral nem CG aprovado. Não declarar ACT/CG completo."
+}

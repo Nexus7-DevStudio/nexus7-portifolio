@@ -1,0 +1,172 @@
+{
+  "schema": 1,
+  "repo": "Nexus7-DevStudio/nexus7-portifolio",
+  "branch": "rfb/r14-reconstrucao-autoral",
+  "goal": "R16 — direção artística, galeria espacial e timeline responsiva sobre R15 v19",
+  "phase": "BLOCKED_RELEASE",
+  "slice": "R16-S01-spatial-motion-verified-candidate",
+  "baseline_sha": "e1d3865eae8e334eed4a2069043bd58d51d50d0d",
+  "last_commit_sha": "9fdeac661d5c1ef957e84397c2087096a59f93e1",
+  "last_verified_sha": "9fdeac661d5c1ef957e84397c2087096a59f93e1",
+  "revision": 8,
+  "updated_at": "2026-12-17",
+  "method": {
+    "repository": "CristianoRFB/rfb-method-gpt",
+    "sha": "6c879a6bc419f7b067db2d9488d90933d18d3cb6",
+    "candidates": [
+      {
+        "pr": 17,
+        "head": "6f7b3e6249bbac7a7c7d020d06bd076f4564f78c",
+        "state": "open/draft"
+      },
+      {
+        "pr": 21,
+        "head": "b32d0f5088f6b7b8f3ac661d7e6c7f9120d07d8f",
+        "state": "open/draft"
+      },
+      {
+        "pr": 22,
+        "head": "4fff8fcb2625b95e45b8e159899d383749c73149",
+        "state": "open/draft"
+      }
+    ]
+  },
+  "production": {
+    "worker": "nexus7-dev-studio",
+    "version": 23,
+    "versionId": "1583b5e8-cf0d-411f-baed-7e84163a2b12",
+    "deploymentId": "db819f2e-9139-4733-bc12-5466b0995152",
+    "percentage": 100,
+    "bindings": [],
+    "compatibility_date": "2026-12-03"
+  },
+  "artisticBaseline": {
+    "version": 2,
+    "id": "cae7eccc-41c2-40a1-ba60-29fef9c37e4c",
+    "modules": [
+      {
+        "name": "worker.mjs",
+        "bytes": 22341,
+        "sha256": "85bf5cf299f624013fd399f5d1e7f6728967ace295a821173b8b47dfc18372a1",
+        "activeEquivalent": "current.mjs"
+      },
+      {
+        "name": "logo-nexus7.mjs",
+        "bytes": 20431,
+        "sha256": "fd3cad7253ba5586059e1b4fde8ddfbba658546e5c24218d5950a3ea5a4d082e",
+        "activeEquivalent": "logo-nexus7.mjs"
+      }
+    ]
+  },
+  "completed": [
+    "GitHub organization access restored; work branch created.",
+    "Method main and three authorized draft heads verified.",
+    "Production deployment and runtime read; v2 module provenance verified from exact bytes.",
+    "Target inventory: 8 open issues, 0 open PRs before checkpoint.",
+    "Exact v2 source archived in reference/v2; both blobs match Cloudflare SHA-256.",
+    "Six real project reference captures versioned; InfoCursos refreshed at 1280x800 and 390x740, StatLab and Granja retained from v23.",
+    "Normative inventory and reading index with immutable SHA/blob refs preserved; no fabricated approval.",
+    "All six real public project captures refreshed 2026-12-17.",
+    "Authorial app reconstructed directly from exact v2, candidate staged and module parity verified.",
+    "Both exact push and PR workflow completed successfully after ARIA selector bug correction.",
+    "R15 commercial architecture, four offers from verified catalog, three application contexts, technology section, four-stage disclosures, FAQ, contextual briefing and accessible nav state added; R14 project functions retained.",
+    "R15 CI PASS at ae6143c5f177ad39ce06fd611db15d92738ff3c2; stage v19 runtime confirmed; mobile CTA corrected after visual review.",
+    "R16: spatial project gallery with three actual project captures, desktop hover/keyboard, mobile scroll snap, active project/case link, timeline active panel on scroll/hover/focus/click, native disclosure retained, CSS feedback and accurate local briefing notice.",
+    "R16 v21: image decode correction and new negative regression; two CI workflows PASS at code SHA 9fdeac661d5c1ef957e84397c2087096a59f93e1; screenshots desktop/mobile gallery and mobile timeline observed."
+  ],
+  "pending": [
+    "Complete missing release evidence only; no repeated successful tests on unchanged code without a reason.",
+    "Obtain media rights evidence and validate legal/privacy requirements applicable to the studio, complete CG/AVT/VSC/TV/lifecycle and module parity.",
+    "Promote exact tested candidate to official worker and verify smoke/rollback, then remove temporary worker only after verification."
+  ],
+  "blockers": [
+    "ACT/CG granular receipts and CLI final verification not complete; same method main SHA retained.",
+    "SC40 legal/privacy and third-party photo provenance not certified; upstream InfoCursos and Granja repository metadata has no declared license; this is not evidence of infringement or of authorization.",
+    "Full AVT14 family review, independent review and complete VSC surface/state coverage not certified; exact deployment modules not hash-reconciled.",
+    "New logos not attached; existing logo retained."
+  ],
+  "next_action": "Resume from tested R16 v21 and code SHA; preserve staging/production until unresolved release gates are cleared.",
+  "evidence": [
+    "Cloudflare historical version API include=modules: exact v2 hashes equal v23 current.mjs and logo-nexus7.mjs.",
+    "GitHub main SHA confirmed via commits API; branch created successfully.",
+    "https://github.com/Nexus7-DevStudio/nexus7-portifolio/actions/runs/50078051414",
+    "https://github.com/Nexus7-DevStudio/nexus7-portifolio/actions/runs/50078063793",
+    "Cloudflare v17 stage: 8/8 modules match GitHub commit; runtime marker and DOM verified."
+  ],
+  "history": [
+    {
+      "event": "ACTIVATION_PARTIAL",
+      "status": "BLOCKED",
+      "date": "2026-12-17"
+    },
+    {
+      "event": "CHECKPOINT_COMMITTED",
+      "sha": "72476c8dafd6460cebbc8e6b8db6cd7d58ac0f24",
+      "date": "2026-12-17"
+    },
+    {
+      "event": "REFERENCE_SOURCE_ARCHIVED",
+      "sha": "44674fe780e583cda7bf482fb6dd7400e732b579",
+      "date": "2026-12-17"
+    },
+    {
+      "event": "REFERENCE_MEDIA_COMMITTED",
+      "sha": "9c5d57ac5bbdcc62872cd5503dee4e4ce30911f8",
+      "date": "2026-12-17"
+    },
+    {
+      "event": "AUTHORIAL_CANDIDATE_CI_VERIFIED",
+      "sha": "845d900ed7c04f8336245efb84533a4f30137395",
+      "stage": "77da2149-6f1f-4417-9b3b-813d10521a44",
+      "date": "2026-12-17"
+    },
+    {
+      "event": "R15_BEFORE_WRITE",
+      "date": "2026-12-17",
+      "baseline": "f567af74dba1da2d8bacb139146392153ab69cad"
+    },
+    {
+      "event": "R15_COMMERCIAL_IMPLEMENTED",
+      "sha": "3f37906a2d4194a13bd6b5982987bd95823dbfff",
+      "stage": "751584e6-772a-426c-b5c7-e1ef90fb3cb8",
+      "date": "2026-12-17"
+    },
+    {
+      "event": "R15_CONTACT_VSC_AND_CI_VERIFIED",
+      "sha": "ae6143c5f177ad39ce06fd611db15d92738ff3c2",
+      "stage": "065dd2ac-f780-4854-93c3-64c57ffe18f7",
+      "date": "2026-12-17"
+    },
+    {
+      "event": "R16_BEFORE_WRITE",
+      "date": "2026-12-17",
+      "baseline": "7ed35cd4d983eba48484d3dffe64f46d40f65f3a",
+      "verifiedCode": "ae6143c5f177ad39ce06fd611db15d92738ff3c2"
+    },
+    {
+      "event": "R16_MOTION_CI_PASS",
+      "sha": "e4aef79047d741f29adf2d4af1aba79f9acc7b2a",
+      "stage": "af74efa8-2e98-472b-9a03-d899d2fad81d",
+      "date": "2026-12-17"
+    },
+    {
+      "event": "R16_MEDIA_DECODE_CI_PASS",
+      "sha": "9fdeac661d5c1ef957e84397c2087096a59f93e1",
+      "stage": "71560b21-2a8f-4022-a8db-d7256a22a2ac",
+      "date": "2026-12-17"
+    }
+  ],
+  "candidate": {
+    "commit": "9fdeac661d5c1ef957e84397c2087096a59f93e1",
+    "entry": "worker/r16-motion/entry.mjs",
+    "stageWorker": "nexus7-dev-studio-r05",
+    "version": 21,
+    "versionId": "71560b21-2a8f-4022-a8db-d7256a22a2ac",
+    "deploymentId": "a75a1ff3-eada-4233-92d4-ea37f7a46407",
+    "moduleParity": "NOT_RECHECKED_BY_HASH",
+    "ci": "https://github.com/Nexus7-DevStudio/nexus7-portifolio/actions/runs/50092615575",
+    "prci": "https://github.com/Nexus7-DevStudio/nexus7-portifolio/actions/runs/50092590365",
+    "pr": "https://github.com/Nexus7-DevStudio/nexus7-portifolio/pull/16",
+    "scope": "HTTP contract and four Chromium suites PASS in two workflows; stage v21 screenshots observed; VSC/CG/AVT full release not certified"
+  }
+}
