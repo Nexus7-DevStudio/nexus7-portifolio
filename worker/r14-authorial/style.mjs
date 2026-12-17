@@ -18,7 +18,7 @@ body[data-release=r14] h2 em{font:400 italic 1em/1 Georgia,serif;letter-spacing:
 .blueprint-control button{min-height:44px;border:1px solid #6f93bd;background:#183655;color:#e3efff;border-radius:6px;padding:6px}
 .blueprint-control button[aria-pressed=true]{background:#b9d6ff;color:#102743}
 .flow-caption{margin:10px 0 0;color:#d6e4f8;font-size:.86rem;line-height:1.4;min-height:2.8em}
-.hero-visual[data-flow=0] .blueprint>rect:nth-of-type(2),.hero-visual[data-flow=1] .blueprint>rect:nth-of-type(3),.hero-visual[data-flow=2] .blueprint>rect:nth-of-type(4){stroke:#c5dfff;stroke-width:3}
+.hero-visual[data-flow-active=0] .blueprint>rect:nth-of-type(2),.hero-visual[data-flow-active=1] .blueprint>rect:nth-of-type(3),.hero-visual[data-flow-active=2] .blueprint>rect:nth-of-type(4){stroke:#c5dfff;stroke-width:3}
 .work,.team,.contact{margin-block:clamp(44px,7vw,100px)}
 .work-heading{display:grid;grid-template-columns:1fr minmax(190px,28%);align-items:end;gap:15px;margin-bottom:24px}
 .work-heading h2{font-size:clamp(3.2rem,7vw,6.6rem);margin-bottom:0}

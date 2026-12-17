@@ -14,8 +14,8 @@ menu.addEventListener('click',()=>setMenu(menu.getAttribute('aria-expanded')!=='
 nav.addEventListener('click',e=>{const a=e.target.closest('a[href^="#"]');if(a&&mobile.matches){setMenu(false);const t=document.getElementById(a.hash.slice(1));if(t){t.tabIndex=-1;t.focus({preventScroll:true})}}});
 document.addEventListener('keydown',e=>{if(e.key==='Escape'&&menu.getAttribute('aria-expanded')==='true'){setMenu(false,true);e.preventDefault()}});
 const flow=['As informações chegam ao sistema.','As regras conferem os dados antes da próxima etapa.','O resultado aparece para quem precisa agir.'];
-for(const b of all('[data-flow]'))b.addEventListener('click',()=>{q('.hero-visual').dataset.flow=b.dataset.flow;all('[data-flow]').forEach(x=>x.setAttribute('aria-pressed',String(x===b)));q('#flow-caption').textContent=flow[Number(b.dataset.flow)]});
-q('.blueprint-control').hidden=false;q('#flow-caption').hidden=false;q('.hero-visual').dataset.flow='0';
+for(const b of all('button[data-flow]'))b.addEventListener('click',()=>{q('.hero-visual').dataset.flowActive=b.dataset.flow;all('button[data-flow]').forEach(x=>x.setAttribute('aria-pressed',String(x===b)));q('#flow-caption').textContent=flow[Number(b.dataset.flow)]});
+q('.blueprint-control').hidden=false;q('#flow-caption').hidden=false;q('.hero-visual').dataset.flowActive='0';
 const cards=all('[data-project]'),grid=q('#project-grid'),selected=new Set(),status=q('#work-status');
 let mode='auto',dialogIndex=0,dialogDevice='desktop',returnFocus=null;
 const normalize=s=>s.normalize('NFD').replace(/[\u0300-\u036f]/g,'').toLowerCase();
