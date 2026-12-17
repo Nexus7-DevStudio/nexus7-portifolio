@@ -14,6 +14,7 @@ try{
 const ctx=await browser.newContext({permissions:['clipboard-read','clipboard-write'],acceptDownloads:true});const p=await ctx.newPage();observe(p);
 await geometry(p,1440,900);
 assert.equal(await p.locator('html').getAttribute('data-r16-ready'),'true');
+await p.waitForFunction(()=>[...document.querySelectorAll('.n16-orbit-media img')].every(i=>i.complete&&i.naturalWidth>0));
 await p.locator('#orbit-next').click();assert.match(await p.locator('#orbit-status').textContent(),/StatLab/);
 await p.locator('#orbit-prev').click();assert.match(await p.locator('#orbit-status').textContent(),/InfoCursos/);
 await p.locator('[data-orbit="2"]').hover();assert.match(await p.locator('#orbit-status').textContent(),/Granja/);
@@ -31,6 +32,8 @@ assert.equal(await count(p),3);
 await p.locator('[data-flow="1"]').click();assert.equal(await p.locator('[data-flow="1"]').getAttribute('aria-pressed'),'true');assert.match(await p.locator('#flow-caption').textContent(),/regras/);
 await p.locator('#trabalho-infocursos .case summary').click();await visible(p.locator('#trabalho-infocursos .case dl'));
 await p.locator('#filters summary').click();await p.locator('#project-search').fill('statlab');assert.equal(await count(p),1);await visible(p.locator('#trabalho-statlab'));
+await p.locator('#project-search').fill('statlab');
+await p.locator('[data-orbit="0"]').click();assert.equal(await count(p),3);assert.equal(new URL(p.url()).hash,'#trabalho-infocursos');
 await p.locator('#project-search').fill('inexistente-teste');assert.equal(await count(p),0);await visible(p.locator('#project-empty'));
 await p.locator('#project-reset').click();assert.equal(await count(p),3);
 await p.locator('#project-owner').selectOption('joao');assert.equal(await count(p),2);
@@ -58,6 +61,8 @@ await visible(p.locator('#nav-toggle'));assert.equal(await p.locator('#nav-toggl
 const w=await p.locator('#trabalho-infocursos img').evaluate(i=>({width:i.getBoundingClientRect().width,viewport:document.documentElement.clientWidth}));assert.ok(Math.abs(w.width-w.viewport)<=2,JSON.stringify(w));
 await p.locator('#kind').selectOption('Site ou portal');await p.locator('#goal').fill('abc');await p.locator('#brief-form button[type=submit]').click();assert.equal(await p.locator('#brief-result').isVisible(),false);
 await p.locator('#goal').fill('                    ');await p.locator('#brief-form button[type=submit]').click();assert.equal(await p.locator('#brief-result').isVisible(),false);
+await p.locator('#goal').fill('Fixture sintética <img src=x onerror="document.body.dataset.testMarker=1"> &bcc=invalid@example.invalid');await p.locator('#brief-form button[type=submit]').click();await visible(p.locator('#brief-result'));assert.equal(await p.locator('body').getAttribute('data-test-marker'),null);assert.match(await p.locator('#draft').inputValue(),/<img src=x/);const mail=await p.locator('#email-draft').getAttribute('href');assert.ok(mail.includes('%26bcc%3D'));assert.ok(!mail.includes('&bcc='));await p.locator('#edit').click();
+assert.equal(await p.evaluate(()=>document.cookie),'');assert.equal(await p.evaluate(()=>sessionStorage.length),0);
 await ctx.close();
 const clean=await browser.newContext({reducedMotion:'reduce',viewport:{width:390,height:844}});const r=await clean.newPage();observe(r);await r.goto(origin+'/#trabalhos',{waitUntil:'networkidle'});assert.equal(await r.locator('html').getAttribute('data-motion'),'reduce');assert.equal(await r.locator('[data-enter=once]').count(),0);await r.locator('#filters summary').click();await r.locator('#project-search').fill('granja');assert.equal(await count(r),1);await r.locator('[data-zoom="granja"]').click();await visible(r.locator('#project-dialog'));await r.keyboard.press('Escape');await clean.close();
 const nojs=await browser.newContext({javaScriptEnabled:false,viewport:{width:390,height:844}});const s=await nojs.newPage();await s.goto(origin);await visible(s.locator('#primary-nav'));await visible(s.locator('[data-orbit="0"]'));await s.locator('.n7-stage summary').nth(2).click();await visible(s.locator('.n7-stage').nth(2).locator('.n7-stage-body'));await visible(s.locator('#trabalho-infocursos'));await s.locator('#trabalho-infocursos .case summary').click();await visible(s.locator('#trabalho-infocursos .case dl'));await visible(s.locator('#contato a.primary'));await nojs.close();
