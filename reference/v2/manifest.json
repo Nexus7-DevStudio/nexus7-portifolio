@@ -1,0 +1,21 @@
+{
+  "source": "Cloudflare Workers Versions API include=modules",
+  "worker": "nexus7-dev-studio",
+  "versionId": "cae7eccc-41c2-40a1-ba60-29fef9c37e4c",
+  "status": "HISTORICAL_REFERENCE_ONLY_NOT_DEPLOYABLE_CANDIDATE",
+  "modules": [
+    {
+      "name": "logo-nexus7.mjs",
+      "bytes": 20431,
+      "sha256": "fd3cad7253ba5586059e1b4fde8ddfbba658546e5c24218d5950a3ea5a4d082e",
+      "type": "application/javascript+module"
+    },
+    {
+      "name": "worker.mjs",
+      "bytes": 22341,
+      "sha256": "85bf5cf299f624013fd399f5d1e7f6728967ace295a821173b8b47dfc18372a1",
+      "type": "application/javascript+module"
+    }
+  ],
+  "note": "Arquivamento exato para referência artística e proveniência. Não restaurar demonstrações removidas. Não publicar diretamente; esta fonte antiga não é o candidato R14."
+}
