@@ -3,12 +3,12 @@
   "repo": "Nexus7-DevStudio/nexus7-portifolio",
   "branch": "rfb/r14-reconstrucao-autoral",
   "goal": "R15 — Nexus7 comercial autoral, referência Armelix, evolução incremental da R14",
-  "phase": "BEFORE_WRITE",
-  "slice": "R15-S01",
+  "phase": "BLOCKED_RELEASE",
+  "slice": "R15-S01-commercial-candidate-tested",
   "baseline_sha": "e1d3865eae8e334eed4a2069043bd58d51d50d0d",
-  "last_commit_sha": "845d900ed7c04f8336245efb84533a4f30137395",
-  "last_verified_sha": "845d900ed7c04f8336245efb84533a4f30137395",
-  "revision": 5,
+  "last_commit_sha": "ae6143c5f177ad39ce06fd611db15d92738ff3c2",
+  "last_verified_sha": "ae6143c5f177ad39ce06fd611db15d92738ff3c2",
+  "revision": 6,
   "updated_at": "2026-12-17",
   "method": {
     "repository": "CristianoRFB/rfb-method-gpt",
@@ -68,19 +68,21 @@
     "Normative inventory and reading index with immutable SHA/blob refs preserved; no fabricated approval.",
     "All six real public project captures refreshed 2026-12-17.",
     "Authorial app reconstructed directly from exact v2, candidate staged and module parity verified.",
-    "Both exact push and PR workflow completed successfully after ARIA selector bug correction."
+    "Both exact push and PR workflow completed successfully after ARIA selector bug correction.",
+    "R15 commercial architecture, four offers from verified catalog, three application contexts, technology section, four-stage disclosures, FAQ, contextual briefing and accessible nav state added; R14 project functions retained.",
+    "R15 CI PASS at ae6143c5f177ad39ce06fd611db15d92738ff3c2; stage v19 runtime confirmed; mobile CTA corrected after visual review."
   ],
   "pending": [
-    "Complete ACT/CG receipts, full catalog decision matrix, media rights and applicable compliance.",
-    "Complete AVT14/SC40/TV/VSC, lifecycle, typography/navigation/motion coverage and preserve/reconcile omitted FAQ and 3D carousel functions.",
-    "Merge and promote exact verified candidate only after every mandatory gate; verify official; remove temporary resources only when approved."
+    "Finish granular ACT/CG read receipts/manual compliance record, release security/legal/media and full AVT14, SC40, TV/VSC and lifecycle evidence; no fabricated approvals.",
+    "Reconcile remaining R14 legacy 3D carousel and auto-open process behavior, visual quality across all states, final logo assets when received; React Bits adapted natively, not imported.",
+    "Only after gates, merge and promote exact verified candidate; verify official and safely clean temporary worker."
   ],
   "blockers": [
-    "ACT/CG full reading/compliance evidence remains incomplete.",
-    "Full release security, legal/media, visual and functional parity gates not complete; CI PASS does not certify all RFB gates.",
-    "R15: CLI de compliance e homologação integral ainda não executados; logos novas não anexadas; material de terceiros sem autorização não incorporado."
+    "Mandatory release evidence incomplete: full RFB compliance, licensing/media and security; ACT/CG CLI NOT_RUN.",
+    "VSC partial; Cloudflare Browser Rendering returned HTTP 429 on final desktop timeline capture. No new paid services.",
+    "New logos not attached; no fabricated assets."
   ],
-  "next_action": "Implementar seção comercial, timeline e FAQ como camada isolada; manter R14 e produção; testar no CI.",
+  "next_action": "Resume from R15 v19 and exact code SHA; finish release gates and missing visual surfaces without recreating R14/R15 or repeating successful same-SHA tests.",
   "evidence": [
     "Cloudflare historical version API include=modules: exact v2 hashes equal v23 current.mjs and logo-nexus7.mjs.",
     "GitHub main SHA confirmed via commits API; branch created successfully.",
@@ -119,19 +121,31 @@
       "event": "R15_BEFORE_WRITE",
       "date": "2026-12-17",
       "baseline": "f567af74dba1da2d8bacb139146392153ab69cad"
+    },
+    {
+      "event": "R15_COMMERCIAL_IMPLEMENTED",
+      "sha": "3f37906a2d4194a13bd6b5982987bd95823dbfff",
+      "stage": "751584e6-772a-426c-b5c7-e1ef90fb3cb8",
+      "date": "2026-12-17"
+    },
+    {
+      "event": "R15_CONTACT_VSC_AND_CI_VERIFIED",
+      "sha": "ae6143c5f177ad39ce06fd611db15d92738ff3c2",
+      "stage": "065dd2ac-f780-4854-93c3-64c57ffe18f7",
+      "date": "2026-12-17"
     }
   ],
   "candidate": {
-    "commit": "845d900ed7c04f8336245efb84533a4f30137395",
-    "entry": "worker/r14-authorial/entry.mjs",
+    "commit": "ae6143c5f177ad39ce06fd611db15d92738ff3c2",
+    "entry": "worker/r15-commercial/entry.mjs",
     "stageWorker": "nexus7-dev-studio-r05",
-    "version": 17,
-    "versionId": "77da2149-6f1f-4417-9b3b-813d10521a44",
-    "deploymentId": "141dfbfa-979c-414d-84bd-faad7e36755c",
-    "moduleParity": 8,
-    "ci": "https://github.com/Nexus7-DevStudio/nexus7-portifolio/actions/runs/50078051414",
-    "prci": "https://github.com/Nexus7-DevStudio/nexus7-portifolio/actions/runs/50078063793",
+    "version": 19,
+    "versionId": "065dd2ac-f780-4854-93c3-64c57ffe18f7",
+    "deploymentId": "7e5fa674-fbbd-4a66-a806-7f75ce4a4c94",
+    "modulesUploaded": 13,
+    "moduleParity": "NOT_RECHECKED_VIA_VERSION_MODULES",
+    "ci": "https://github.com/Nexus7-DevStudio/nexus7-portifolio/actions/runs/50083579647",
     "pr": "https://github.com/Nexus7-DevStudio/nexus7-portifolio/pull/16",
-    "scope": "CI + runtime smoke only; not release certified"
+    "scope": "HTTP contract and three Chromium suites PASS; runtime DOM and mobile hero verified; full VSC and release gates incomplete"
   }
 }

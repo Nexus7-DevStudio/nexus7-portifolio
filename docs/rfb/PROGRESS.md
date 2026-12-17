@@ -9,3 +9,7 @@
 - Capturas reais atuais 6/6, três projetos, ambas as resoluções; ver manifesto. Não afirmar que os sistemas internos ou direitos de terceiros foram homologados.
 - Escolha funcional: exemplos ilustrativos removidos conforme ordem explícita; filtros, ordenação, comparação, cópia, ampliação, galeria sequencial, contato mailto, rascunho local, download, diagrama e equipes disponíveis. Carrossel tridimensional e FAQ antigos não foram transplantados; galeria modal é alternativa funcional, e preservação integral desses elementos ainda precisa ser reconciliada no gate de regressão. Não esconder a divergência.
 - ACT-2/CG1 ainda sem recibo integral comprovado; checkCompliance automatizado NOT_RUN. Matrizes abaixo documentam evidências parciais, não substituem aplicação completa das normas. SC40, AVT14, TV integral, lifecycle, RB-SEL/TYPO/NAV/UX/MOT, VSC e direitos de mídia permanecem parcialmente verificados. Sem promoção até resolver os itens obrigatórios.
+
+
+## R15 — narrativa comercial
+Implementada e testada em homologação v19. [Relatório da rodada](R15-REPORT.md), [direção comercial](../design/R15-COMMERCIAL.md), [CI](https://github.com/Nexus7-DevStudio/nexus7-portifolio/actions/runs/50083579647). Produção v23 preservada; release gates incompletos.

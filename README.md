@@ -156,3 +156,7 @@ Capturas públicas atualizadas em 17/12/2026 (direitos de mídia ainda pendentes
 | ![InfoCursos](reference/captures/infocursos-desktop.webp) | ![StatLab](reference/captures/statlab-desktop.webp) | ![Granja](reference/captures/granja-desktop.webp) |
 
 [Manifesto das capturas](reference/captures/manifest.json) · [Proveniência v2](reference/v2/manifest.json) · [Status R14](docs/rfb/PROGRESS.md) · [Testes reais](https://github.com/Nexus7-DevStudio/nexus7-portifolio/actions/runs/50078051414)
+
+
+## R15 — candidato comercial
+Evolução incremental da R14 com catálogo real, contextos de aplicação, engenharia, timeline, FAQ e CTA de contato. [Homologação](https://nexus7-dev-studio-r05.on7.workers.dev/) v19; [CI](https://github.com/Nexus7-DevStudio/nexus7-portifolio/actions/runs/50083579647) PASS. [Relatório e limites](docs/rfb/R15-REPORT.md). Não é release oficial; capturas de projetos acima continuam sendo a evidência histórica R14, não screenshots do layout R15.
