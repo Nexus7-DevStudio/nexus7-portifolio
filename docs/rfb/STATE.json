@@ -4,11 +4,11 @@
   "branch": "rfb/r14-reconstrucao-autoral",
   "goal": "R14 — reconstrução autoral da Nexus7 a partir da v2 azul; preservar funcionalidades, validar e publicar somente após todos os gates.",
   "phase": "BLOCKED",
-  "slice": "S001-activation-and-provenance",
+  "slice": "S001-reference-recovery-and-media",
   "baseline_sha": "e1d3865eae8e334eed4a2069043bd58d51d50d0d",
-  "last_commit_sha": "72476c8dafd6460cebbc8e6b8db6cd7d58ac0f24",
+  "last_commit_sha": "9c5d57ac5bbdcc62872cd5503dee4e4ce30911f8",
   "last_verified_sha": null,
-  "revision": 2,
+  "revision": 3,
   "updated_at": "2026-12-17",
   "method": {
     "repository": "CristianoRFB/rfb-method-gpt",
@@ -62,18 +62,21 @@
     "GitHub organization access restored; work branch created.",
     "Method main and three authorized draft heads verified.",
     "Production deployment and runtime read; v2 module provenance verified from exact bytes.",
-    "Target inventory: 8 open issues, 0 open PRs before checkpoint."
+    "Target inventory: 8 open issues, 0 open PRs before checkpoint.",
+    "Exact v2 source archived in reference/v2; both blobs match Cloudflare SHA-256.",
+    "Six real project reference captures versioned; InfoCursos refreshed at 1280x800 and 390x740, StatLab and Granja retained from v23.",
+    "Normative inventory and reading index with immutable SHA/blob refs preserved; no fabricated approval."
   ],
   "pending": [
-    "Complete full mandatory method and candidate-document reading, ACT/CG receipt and preflight.",
-    "Recover and review source into isolated work branch; no secrets or private evidence in public repository.",
-    "Implement R14, update real screenshots, test and persist all gate evidence, review and promote exact candidate."
+    "Complete ACT-2/CG1 full verified reading receipts and manual/automated preflight.",
+    "Revalidate StatLab and Granja current availability and captures; establish media rights evidence for refreshed project assets.",
+    "Implement R14 candidate; run all applicable functional/adversarial/regression/visual gates; merge and deploy only with evidence."
   ],
   "blockers": [
-    "ACT-2/CG1 incomplete: mandatory reading and candidate diffs not fully consumed; automated compliance gate NOT_RUN.",
-    "No new product candidate, QA or promotion in this session."
+    "ACT-2/CG1 reading receipts remain incomplete: not all full-reading coverage and order proven; compliance CLI NOT_RUN.",
+    "No new functional candidate or candidate QA/deploy; no promotion authorized by gates."
   ],
-  "next_action": "Resume remaining immutable RFB reading queue and candidate PR #22 norms; complete preflight before editing application. Do not repeat v2 history investigation or GitHub authorization unless state changes.",
+  "next_action": "Use recovered reference/v2 and reference/captures, reconcile activation-reading-index.json into full verifiable receipts before application edits. Do not repeat v2 recovery or InfoCursos capture.",
   "evidence": [
     "Cloudflare historical version API include=modules: exact v2 hashes equal v23 current.mjs and logo-nexus7.mjs.",
     "GitHub main SHA confirmed via commits API; branch created successfully."
@@ -87,6 +90,16 @@
     {
       "event": "CHECKPOINT_COMMITTED",
       "sha": "72476c8dafd6460cebbc8e6b8db6cd7d58ac0f24",
+      "date": "2026-12-17"
+    },
+    {
+      "event": "REFERENCE_SOURCE_ARCHIVED",
+      "sha": "44674fe780e583cda7bf482fb6dd7400e732b579",
+      "date": "2026-12-17"
+    },
+    {
+      "event": "REFERENCE_MEDIA_COMMITTED",
+      "sha": "9c5d57ac5bbdcc62872cd5503dee4e4ce30911f8",
       "date": "2026-12-17"
     }
   ]

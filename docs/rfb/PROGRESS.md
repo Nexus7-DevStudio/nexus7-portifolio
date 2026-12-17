@@ -1,11 +1,10 @@
-# R14 — checkpoint de ativação e proveniência
+# R14 — estado de execução
 
-**Status: BLOCKED / preflight incompleto.** Nenhuma mudança funcional, novo candidato ou publicação foi feita nesta sessão. Este commit é somente documentação de retomada, não implementação nem homologação.
+**BLOCKED para implementação/publicação integral.** Produção v23, ID 1583b5e8-cf0d-411f-baed-7e84163a2b12, 100% do tráfego na consulta desta rodada; nenhuma alteração Cloudflare de produção realizada.
 
-- Acesso de escrita à organização restabelecido; branch de trabalho criada.
-- Produção v23 (100%), sem bindings, preservada; rollback histórico disponível, não testado nesta sessão.
-- v2 azul recuperável exatamente pelo endpoint de versões com `include=modules`; os dois módulos coincidem por SHA-256 com a base original contida na v23. Não utilizar v35 como estética.
-- Main RFB `6c879a6bc419f7b067db2d9488d90933d18d3cb6`; PRs #17, #21 e #22 ainda abertos/draft; leitura candidata autorizada, não merge.
-- RFB-REPORT: CORE/COMPLIANCE/GITHUB/ORCHESTRATOR e TRIPLE_VERIFICATION: PARTIAL (leitura/inventário); os demais módulos e gates não concluídos permanecem NOT_RUN ou pendentes de classificação. Não existe recibo de conformidade integral. Nenhum teste funcional novo executado.
+- Fonte v2 exata arquivada em `reference/v2/` (commit 44674fe780e583cda7bf482fb6dd7400e732b579); hashes conferidos, não candidato implantável.
+- Seis capturas reais inspecionadas em `reference/captures/` (commit 9c5d57ac5bbdcc62872cd5503dee4e4ce30911f8); InfoCursos atualizado em desktop/mobile; StatLab e Granja históricos. HTTP 429 inicial de screenshot desktop resolvido mediante nova consulta posterior. Direitos de mídia e estado atual de StatLab/Granja ainda não homologados.
+- Inventário normativo fixado e índice de leitura em `docs/rfb/activation-inventory.json` e `activation-reading-index.json`; não são recibos FULL nem aprovação automatizada. ACT/CG parcial, CLI NOT_RUN.
+- Sem candidato funcional novo; RB-SEL, TYPO, NAV, UX, MOT, SC40, AVT14, TV, VSC, QA, CI e promoção não verificados para R14. PR #16 permanece draft. Nenhum merge, deploy, exclusão ou envio.
 
-Retomada: consultar `STATE.json`, completar ACT-2/CG1 e normas candidatas em SHAs fixados, registrar matriz e preflight; só então editar código, homologar e promover. Preservar produção e Worker de homologação até prova e autorização de limpeza. Não repetir pesquisa histórica nem inventar aprovação.
+Próximo passo registrado em STATE.json. Não repetir recuperação histórica.
