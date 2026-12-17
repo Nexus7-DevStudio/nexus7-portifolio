@@ -1,0 +1,65 @@
+{
+  "status": "REFERENCE_MEDIA_NOT_RELEASE",
+  "items": [
+    {
+      "path": "reference/captures/infocursos-desktop.webp",
+      "gitBlob": "17a81cdd1b51b27546b0aa1c9b1e286d3f5cb8c7",
+      "source": "https://nevez06.github.io/infocursos/",
+      "kind": "REAL_CAPTURE",
+      "captured_at": "2026-12-17",
+      "viewport": "1280x800",
+      "privacy_review": "Public unauthenticated interface; no visible private account details in observed screenshot.",
+      "note": "Current public page; inspected pixels. Photo is embedded in source site; separate rights proof remains pending before new release."
+    },
+    {
+      "path": "reference/captures/infocursos-mobile.webp",
+      "gitBlob": "091b66f1ff1dd60df08395cad07f8a2449d81a91",
+      "source": "https://nevez06.github.io/infocursos/",
+      "kind": "REAL_CAPTURE",
+      "captured_at": "2026-12-17",
+      "viewport": "390x740",
+      "privacy_review": "Public unauthenticated interface; no visible private account details in observed screenshot.",
+      "note": "Current public page; inspected pixels. Photo is embedded in source site; separate rights proof remains pending before new release."
+    },
+    {
+      "path": "reference/captures/statlab-mobile.webp",
+      "gitBlob": "efbef655c5dcefc93d3f28ec912f26133ae3e479",
+      "source": "Cloudflare v23 public screenshot asset",
+      "kind": "REAL_CAPTURE",
+      "captured_at": null,
+      "viewport": null,
+      "privacy_review": "Public unauthenticated interface; no visible private account details in observed screenshot.",
+      "note": "Existing published capture, historical; inspected pixels. Current project state not yet revalidated."
+    },
+    {
+      "path": "reference/captures/statlab-desktop.webp",
+      "gitBlob": "eca114e2cde23ad2b3ac55d24732843476974e22",
+      "source": "Cloudflare v23 public screenshot asset",
+      "kind": "REAL_CAPTURE",
+      "captured_at": null,
+      "viewport": null,
+      "privacy_review": "Public unauthenticated interface; no visible private account details in observed screenshot.",
+      "note": "Existing published capture, historical; inspected pixels. Current project state not yet revalidated."
+    },
+    {
+      "path": "reference/captures/granja-mobile.webp",
+      "gitBlob": "1db3b7511d97233ddf84bce3f7c216b235248aef",
+      "source": "Cloudflare v23 public screenshot asset",
+      "kind": "REAL_CAPTURE",
+      "captured_at": null,
+      "viewport": null,
+      "privacy_review": "Public unauthenticated interface; no visible private account details in observed screenshot.",
+      "note": "Existing published capture, historical; inspected pixels. Current project state not yet revalidated."
+    },
+    {
+      "path": "reference/captures/granja-desktop.webp",
+      "gitBlob": "63289fd6ccc01f1a133da4b0d87d0bbccf8d6427",
+      "source": "Cloudflare v23 public screenshot asset",
+      "kind": "REAL_CAPTURE",
+      "captured_at": null,
+      "viewport": null,
+      "privacy_review": "Public unauthenticated interface; no visible private account details in observed screenshot.",
+      "note": "Existing published capture, historical; inspected pixels. Current project state not yet revalidated."
+    }
+  ]
+}
