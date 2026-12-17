@@ -13,3 +13,7 @@
 
 ## R15 — narrativa comercial
 Implementada e testada em homologação v19. [Relatório da rodada](R15-REPORT.md), [direção comercial](../design/R15-COMMERCIAL.md), [CI](https://github.com/Nexus7-DevStudio/nexus7-portifolio/actions/runs/50083579647). Produção v23 preservada; release gates incompletos.
+
+
+## R16 — galeria e timeline
+Homologação v21, código 9fdeac661d5c1ef957e84397c2087096a59f93e1, CI PASS. [Relatório R16](R16-REPORT.md). Produção v23 preservada; liberação bloqueada por evidência obrigatória incompleta.

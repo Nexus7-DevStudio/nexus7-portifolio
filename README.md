@@ -160,3 +160,7 @@ Capturas públicas atualizadas em 17/12/2026 (direitos de mídia ainda pendentes
 
 ## R15 — candidato comercial
 Evolução incremental da R14 com catálogo real, contextos de aplicação, engenharia, timeline, FAQ e CTA de contato. [Homologação](https://nexus7-dev-studio-r05.on7.workers.dev/) v19; [CI](https://github.com/Nexus7-DevStudio/nexus7-portifolio/actions/runs/50083579647) PASS. [Relatório e limites](docs/rfb/R15-REPORT.md). Não é release oficial; capturas de projetos acima continuam sendo a evidência histórica R14, não screenshots do layout R15.
+
+
+## R16 — candidato de motion
+Galeria espacial e timeline narrativa; [homologação v21](https://nexus7-dev-studio-r05.on7.workers.dev/) · [CI](https://github.com/Nexus7-DevStudio/nexus7-portifolio/actions/runs/50092615575) · [relatório](docs/rfb/R16-REPORT.md). Não é release oficial. As capturas históricas R14 não são evidências de revisão visual integral R16.

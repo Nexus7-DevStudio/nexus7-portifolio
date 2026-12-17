@@ -3,12 +3,12 @@
   "repo": "Nexus7-DevStudio/nexus7-portifolio",
   "branch": "rfb/r14-reconstrucao-autoral",
   "goal": "R16 — direção artística, galeria espacial e timeline responsiva sobre R15 v19",
-  "phase": "BEFORE_WRITE",
-  "slice": "R16-S01",
+  "phase": "BLOCKED_RELEASE",
+  "slice": "R16-S01-spatial-motion-verified-candidate",
   "baseline_sha": "e1d3865eae8e334eed4a2069043bd58d51d50d0d",
-  "last_commit_sha": "ae6143c5f177ad39ce06fd611db15d92738ff3c2",
-  "last_verified_sha": "ae6143c5f177ad39ce06fd611db15d92738ff3c2",
-  "revision": 7,
+  "last_commit_sha": "9fdeac661d5c1ef957e84397c2087096a59f93e1",
+  "last_verified_sha": "9fdeac661d5c1ef957e84397c2087096a59f93e1",
+  "revision": 8,
   "updated_at": "2026-12-17",
   "method": {
     "repository": "CristianoRFB/rfb-method-gpt",
@@ -70,19 +70,22 @@
     "Authorial app reconstructed directly from exact v2, candidate staged and module parity verified.",
     "Both exact push and PR workflow completed successfully after ARIA selector bug correction.",
     "R15 commercial architecture, four offers from verified catalog, three application contexts, technology section, four-stage disclosures, FAQ, contextual briefing and accessible nav state added; R14 project functions retained.",
-    "R15 CI PASS at ae6143c5f177ad39ce06fd611db15d92738ff3c2; stage v19 runtime confirmed; mobile CTA corrected after visual review."
+    "R15 CI PASS at ae6143c5f177ad39ce06fd611db15d92738ff3c2; stage v19 runtime confirmed; mobile CTA corrected after visual review.",
+    "R16: spatial project gallery with three actual project captures, desktop hover/keyboard, mobile scroll snap, active project/case link, timeline active panel on scroll/hover/focus/click, native disclosure retained, CSS feedback and accurate local briefing notice.",
+    "R16 v21: image decode correction and new negative regression; two CI workflows PASS at code SHA 9fdeac661d5c1ef957e84397c2087096a59f93e1; screenshots desktop/mobile gallery and mobile timeline observed."
   ],
   "pending": [
-    "Finish granular ACT/CG read receipts/manual compliance record, release security/legal/media and full AVT14, SC40, TV/VSC and lifecycle evidence; no fabricated approvals.",
-    "Reconcile remaining R14 legacy 3D carousel and auto-open process behavior, visual quality across all states, final logo assets when received; React Bits adapted natively, not imported.",
-    "Only after gates, merge and promote exact verified candidate; verify official and safely clean temporary worker."
+    "Complete missing release evidence only; no repeated successful tests on unchanged code without a reason.",
+    "Obtain media rights evidence and validate legal/privacy requirements applicable to the studio, complete CG/AVT/VSC/TV/lifecycle and module parity.",
+    "Promote exact tested candidate to official worker and verify smoke/rollback, then remove temporary worker only after verification."
   ],
   "blockers": [
-    "Mandatory release evidence incomplete: full RFB compliance, licensing/media and security; ACT/CG CLI NOT_RUN.",
-    "VSC partial; Cloudflare Browser Rendering returned HTTP 429 on final desktop timeline capture. No new paid services.",
-    "New logos not attached; no fabricated assets."
+    "ACT/CG granular receipts and CLI final verification not complete; same method main SHA retained.",
+    "SC40 legal/privacy and third-party photo provenance not certified; upstream InfoCursos and Granja repository metadata has no declared license; this is not evidence of infringement or of authorization.",
+    "Full AVT14 family review, independent review and complete VSC surface/state coverage not certified; exact deployment modules not hash-reconciled.",
+    "New logos not attached; existing logo retained."
   ],
-  "next_action": "Incrementar R15 sem alterar dados, links, projeto ou produção; adicionar testes de interação e verificar homologação.",
+  "next_action": "Resume from tested R16 v21 and code SHA; preserve staging/production until unresolved release gates are cleared.",
   "evidence": [
     "Cloudflare historical version API include=modules: exact v2 hashes equal v23 current.mjs and logo-nexus7.mjs.",
     "GitHub main SHA confirmed via commits API; branch created successfully.",
@@ -139,19 +142,31 @@
       "date": "2026-12-17",
       "baseline": "7ed35cd4d983eba48484d3dffe64f46d40f65f3a",
       "verifiedCode": "ae6143c5f177ad39ce06fd611db15d92738ff3c2"
+    },
+    {
+      "event": "R16_MOTION_CI_PASS",
+      "sha": "e4aef79047d741f29adf2d4af1aba79f9acc7b2a",
+      "stage": "af74efa8-2e98-472b-9a03-d899d2fad81d",
+      "date": "2026-12-17"
+    },
+    {
+      "event": "R16_MEDIA_DECODE_CI_PASS",
+      "sha": "9fdeac661d5c1ef957e84397c2087096a59f93e1",
+      "stage": "71560b21-2a8f-4022-a8db-d7256a22a2ac",
+      "date": "2026-12-17"
     }
   ],
   "candidate": {
-    "commit": "ae6143c5f177ad39ce06fd611db15d92738ff3c2",
-    "entry": "worker/r15-commercial/entry.mjs",
+    "commit": "9fdeac661d5c1ef957e84397c2087096a59f93e1",
+    "entry": "worker/r16-motion/entry.mjs",
     "stageWorker": "nexus7-dev-studio-r05",
-    "version": 19,
-    "versionId": "065dd2ac-f780-4854-93c3-64c57ffe18f7",
-    "deploymentId": "7e5fa674-fbbd-4a66-a806-7f75ce4a4c94",
-    "modulesUploaded": 13,
-    "moduleParity": "NOT_RECHECKED_VIA_VERSION_MODULES",
-    "ci": "https://github.com/Nexus7-DevStudio/nexus7-portifolio/actions/runs/50083579647",
+    "version": 21,
+    "versionId": "71560b21-2a8f-4022-a8db-d7256a22a2ac",
+    "deploymentId": "a75a1ff3-eada-4233-92d4-ea37f7a46407",
+    "moduleParity": "NOT_RECHECKED_BY_HASH",
+    "ci": "https://github.com/Nexus7-DevStudio/nexus7-portifolio/actions/runs/50092615575",
+    "prci": "https://github.com/Nexus7-DevStudio/nexus7-portifolio/actions/runs/50092590365",
     "pr": "https://github.com/Nexus7-DevStudio/nexus7-portifolio/pull/16",
-    "scope": "HTTP contract and three Chromium suites PASS; runtime DOM and mobile hero verified; full VSC and release gates incomplete"
+    "scope": "HTTP contract and four Chromium suites PASS in two workflows; stage v21 screenshots observed; VSC/CG/AVT full release not certified"
   }
 }
