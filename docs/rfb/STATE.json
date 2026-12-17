@@ -2,13 +2,13 @@
   "schema": 1,
   "repo": "Nexus7-DevStudio/nexus7-portifolio",
   "branch": "rfb/r14-reconstrucao-autoral",
-  "goal": "R15 — Nexus7 comercial autoral, referência Armelix, evolução incremental da R14",
-  "phase": "BLOCKED_RELEASE",
-  "slice": "R15-S01-commercial-candidate-tested",
+  "goal": "R16 — direção artística, galeria espacial e timeline responsiva sobre R15 v19",
+  "phase": "BEFORE_WRITE",
+  "slice": "R16-S01",
   "baseline_sha": "e1d3865eae8e334eed4a2069043bd58d51d50d0d",
   "last_commit_sha": "ae6143c5f177ad39ce06fd611db15d92738ff3c2",
   "last_verified_sha": "ae6143c5f177ad39ce06fd611db15d92738ff3c2",
-  "revision": 6,
+  "revision": 7,
   "updated_at": "2026-12-17",
   "method": {
     "repository": "CristianoRFB/rfb-method-gpt",
@@ -82,7 +82,7 @@
     "VSC partial; Cloudflare Browser Rendering returned HTTP 429 on final desktop timeline capture. No new paid services.",
     "New logos not attached; no fabricated assets."
   ],
-  "next_action": "Resume from R15 v19 and exact code SHA; finish release gates and missing visual surfaces without recreating R14/R15 or repeating successful same-SHA tests.",
+  "next_action": "Incrementar R15 sem alterar dados, links, projeto ou produção; adicionar testes de interação e verificar homologação.",
   "evidence": [
     "Cloudflare historical version API include=modules: exact v2 hashes equal v23 current.mjs and logo-nexus7.mjs.",
     "GitHub main SHA confirmed via commits API; branch created successfully.",
@@ -133,6 +133,12 @@
       "sha": "ae6143c5f177ad39ce06fd611db15d92738ff3c2",
       "stage": "065dd2ac-f780-4854-93c3-64c57ffe18f7",
       "date": "2026-12-17"
+    },
+    {
+      "event": "R16_BEFORE_WRITE",
+      "date": "2026-12-17",
+      "baseline": "7ed35cd4d983eba48484d3dffe64f46d40f65f3a",
+      "verifiedCode": "ae6143c5f177ad39ce06fd611db15d92738ff3c2"
     }
   ],
   "candidate": {
