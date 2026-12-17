@@ -1,0 +1,5 @@
+# R14 — base autoral corrigida
+
+A primeira composição R14 tinha retomado as demonstrações da produção v23. Isso contrariava a decisão explícita de remover exemplos. O novo candidato importa exclusivamente os dois módulos exatos da v2 para estrutura e estilo. Os módulos v23 e o protótipo anterior permanecem como referência histórica e testes, não são importados no candidato.
+
+A v2 azul, título misto com Georgia, diagrama SVG, marca e contratos HTTP foram preservados. Migração funcional deliberada: filtro real, seleção de capturas, galeria com modal e teclado, comparação, compartilhamento, briefing local, download, contatos mailto, equipe e redução de movimento. As demonstrações e antes/depois são removidas por decisão explícita do titular. O layout editorial alterna a composição em desktop e oferece capturas em largura integral em mobile. Todos os seis arquivos de mídia são capturas públicas atualizadas em 17/12/2026. Sem novas dependências de runtime, sem envio ou coleta de dados. Não afirmar uso integral das bibliotecas externas; CSS/SVG/JS nativos adaptam mecanismos pertinentes. Homologação e gates pendentes.
