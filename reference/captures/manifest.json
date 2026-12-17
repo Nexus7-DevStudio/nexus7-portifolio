@@ -23,43 +23,43 @@
     },
     {
       "path": "reference/captures/statlab-mobile.webp",
-      "gitBlob": "efbef655c5dcefc93d3f28ec912f26133ae3e479",
-      "source": "Cloudflare v23 public screenshot asset",
+      "gitBlob": "f7c8fc6fa09fd90be9aa92bfc16137edd8f366ce",
+      "source": "https://77-statlab-estatistica.on7.workers.dev/",
       "kind": "REAL_CAPTURE",
-      "captured_at": null,
-      "viewport": null,
+      "captured_at": "2026-12-17",
+      "viewport": "390x740",
       "privacy_review": "Public unauthenticated interface; no visible private account details in observed screenshot.",
-      "note": "Existing published capture, historical; inspected pixels. Current project state not yet revalidated."
+      "note": "Fresh public unauthenticated screenshot, inspected; no private data observed. Media rights beyond project ownership not independently certified."
     },
     {
       "path": "reference/captures/statlab-desktop.webp",
-      "gitBlob": "eca114e2cde23ad2b3ac55d24732843476974e22",
-      "source": "Cloudflare v23 public screenshot asset",
+      "gitBlob": "763771f46ea1f83ab87620d83c6c2fd0605c1f60",
+      "source": "https://77-statlab-estatistica.on7.workers.dev/",
       "kind": "REAL_CAPTURE",
-      "captured_at": null,
-      "viewport": null,
+      "captured_at": "2026-12-17",
+      "viewport": "1280x800",
       "privacy_review": "Public unauthenticated interface; no visible private account details in observed screenshot.",
-      "note": "Existing published capture, historical; inspected pixels. Current project state not yet revalidated."
+      "note": "Fresh public unauthenticated screenshot, inspected; no private data observed. Media rights beyond project ownership not independently certified."
     },
     {
       "path": "reference/captures/granja-mobile.webp",
-      "gitBlob": "1db3b7511d97233ddf84bce3f7c216b235248aef",
-      "source": "Cloudflare v23 public screenshot asset",
+      "gitBlob": "2f551a9cf5aace82b87f0657774ca4df69e295a1",
+      "source": "https://nevez06.github.io/Granja/",
       "kind": "REAL_CAPTURE",
-      "captured_at": null,
-      "viewport": null,
+      "captured_at": "2026-12-17",
+      "viewport": "390x740",
       "privacy_review": "Public unauthenticated interface; no visible private account details in observed screenshot.",
-      "note": "Existing published capture, historical; inspected pixels. Current project state not yet revalidated."
+      "note": "Fresh public unauthenticated screenshot, inspected; no private data observed. Media rights beyond project ownership not independently certified."
     },
     {
       "path": "reference/captures/granja-desktop.webp",
-      "gitBlob": "63289fd6ccc01f1a133da4b0d87d0bbccf8d6427",
-      "source": "Cloudflare v23 public screenshot asset",
+      "gitBlob": "d6a68442f92a27874447936995b73f17e0c2762d",
+      "source": "https://nevez06.github.io/Granja/",
       "kind": "REAL_CAPTURE",
-      "captured_at": null,
-      "viewport": null,
+      "captured_at": "2026-12-17",
+      "viewport": "1280x800",
       "privacy_review": "Public unauthenticated interface; no visible private account details in observed screenshot.",
-      "note": "Existing published capture, historical; inspected pixels. Current project state not yet revalidated."
+      "note": "Fresh public unauthenticated screenshot, inspected; no private data observed. Media rights beyond project ownership not independently certified."
     }
   ]
 }
