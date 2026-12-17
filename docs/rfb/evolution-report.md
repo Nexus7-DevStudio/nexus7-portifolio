@@ -1,0 +1,9 @@
+# R14 — first isolated implementation slice
+
+- Source of visual and structural identity: exact v2 in `reference/v2`; v23 active has the same original Worker bytes. No v35 source consulted.
+- Selected direction: editorial blueprint, navy opening, v2 paper/ink palette, serif headings, asymmetric work showcase. Alternatives considered: continuous dark technical dashboard (too close to a product dashboard); monochrome magazine (would lose blue identity); selected blue editorial approach (preserves the historic diagram and shifts proof before examples).
+- Functional migration: exact v23 modules in `worker/baseline`; new entrypoint composes separate markup, CSS, client, cases and media modules. No existing route or form is deleted. Draft remains local; no contact sent. The current README static site remains separately identified; not treated as the Worker source.
+- Improvements: real project context details, early portfolio, visible carousel buttons, mobile disclosure with Escape, semantic typography treatments, native focus, refreshed InfoCursos captures in both gallery paths; explicit allowlist of image names prevents inherited object properties being decoded.
+- Candidate only. Full ACT/CG receipts, independent review, all required QA and media provenance are not yet verified. No production or main mutation authorized until those gates pass. No third-party packages added. Awwwards repository documentation consulted; MCP not installed. transitions.dev inaccessible at this consultation. Taste Skill, React Bits catalog, Unslop and MotionSites consulted as references; no external code installed.
+- Existing illustrations, controls, links, brief fields and comparison preserved intentionally because the current production contains them; no new fictitious functionality.
+- Baseline v23 and rollback ID in `worker/baseline/manifest.json`. Tests: `node --test tests/r14-worker.test.mjs`; syntax/HTTP tests do not substitute UI browser or full TV.

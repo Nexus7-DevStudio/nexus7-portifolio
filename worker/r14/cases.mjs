@@ -1,0 +1,10 @@
+export const cases=Object.freeze({
+  infocursos:{name:"InfoCursos",purpose:"Ajudar quem está começando a encontrar uma trilha de formação em tecnologia.",experience:"A interface atual apresenta caminhos de estudo, acesso à área do aluno e uma ação para experimentar uma aula.",evidence:"Capturas da página pública, desktop e celular, em 17/12/2026.",scope:"A captura comprova a interface pública; não comprova matrículas, progresso persistido ou resultados de alunos."},
+  statlab:{name:"StatLab",purpose:"Orientar exercícios de estatística aplicada.",experience:"O visitante escolhe uma categoria de cálculo, como tamanho da amostra ou intervalo de confiança, e encontra campos e fórmulas.",evidence:"Capturas públicas preservadas da versão anterior.",scope:"A captura evidencia a interface de cálculo; não atesta validação de todas as fórmulas nesta rodada."},
+  granja:{name:"Granja",purpose:"Apresentar uma entrada para um sistema de cadastro.",experience:"A página pública oferece caminhos separados para novo cadastro e login.",evidence:"Capturas públicas preservadas da versão anterior, sem contas ou dados cadastrados.",scope:"A captura não comprova autorização, persistência ou operação interna."}
+});
+const esc=s=>String(s).replace(/[&<>"']/g,c=>({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#39;"}[c]));
+export function caseDetails(id){
+ const p=cases[id]; if(!p)return "";
+ return '<details class="r14-case"><summary>Conhecer o projeto <svg viewBox="0 0 20 20" width="20" height="20" aria-hidden="true"><path d="M5 8l5 5 5-5" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/></svg></summary><dl><div><dt>Objetivo</dt><dd>'+esc(p.purpose)+'</dd></div><div><dt>Experiência</dt><dd>'+esc(p.experience)+'</dd></div><div><dt>Evidência</dt><dd>'+esc(p.evidence)+'</dd></div><div><dt>Limites da evidência</dt><dd>'+esc(p.scope)+'</dd></div></dl><a class="r14-case-cta" href="#rascunho">Rascunhar uma necessidade semelhante</a></details>';
+}
