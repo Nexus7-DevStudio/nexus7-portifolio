@@ -17,7 +17,7 @@ export function commercialHTML(s){
  s=s.replace('content="R14-AUTHORIAL"','content="R15-COMMERCIAL"').replace('<body data-release="r14">','<body data-release="r14" data-commercial="r15">');
  s=s.replace('<a href="#trabalhos">Projetos</a><a href="#processo">Processo</a>','<a href="#servicos">Soluções</a><a href="#trabalhos">Projetos</a><a href="#processo">Processo</a>');
  s=s.replace('Criamos sites, sistemas de gestão e integrações para organizar o trabalho e simplificar rotinas.','Sites, sistemas e integrações sob medida para negócios que precisam organizar a operação e sua presença digital.');
- s=s.replace('<div class="actions"><a class="primary" href="#trabalhos">Ver projetos','<div class="actions"><a class="primary" href="#trabalhos">Explorar projetos');
+ s=s.replace(/<div class="actions"><a class="primary" href="#trabalhos">Ver projetos([\s\S]*?)<\/a><a class="secondary" href="#contato">Falar com a equipe<\/a><\/div>/,'<div class="actions"><a class="primary" href="#contato">Falar com a equipe '+arrow+'</a><a class="secondary" href="#trabalhos">Explorar projetos</a></div>');
  s=s.replace('<p class="overline"><span></span> Portfólio</p>',eyebrow('04','Portfólio'));
  s=before(s,'trabalhos',manifesto+offerings+segments);
  s=replaceSection(s,'processo',engineering+timeline);
