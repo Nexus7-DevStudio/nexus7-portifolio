@@ -1,0 +1,106 @@
+{
+  "kind": "EXACT_ACTIVE_FUNCTIONAL_BASELINE",
+  "version": "1583b5e8-cf0d-411f-baed-7e84163a2b12",
+  "entry": "motion-r04.mjs",
+  "compatibility_date": "2026-12-03",
+  "bindings": [],
+  "modules": [
+    {
+      "name": "current.mjs",
+      "sha256": "85bf5cf299f624013fd399f5d1e7f6728967ace295a821173b8b47dfc18372a1",
+      "bytes": 22341,
+      "type": "application/javascript+module"
+    },
+    {
+      "name": "images.mjs",
+      "sha256": "dd8f23791ae097e3582e847e4b81fd3e5a8daf16a419391ab8cc9f276769ff85",
+      "bytes": 125880,
+      "type": "application/javascript+module"
+    },
+    {
+      "name": "logo-nexus7.mjs",
+      "sha256": "fd3cad7253ba5586059e1b4fde8ddfbba658546e5c24218d5950a3ea5a4d082e",
+      "bytes": 20431,
+      "type": "application/javascript+module"
+    },
+    {
+      "name": "motion-r03.mjs",
+      "sha256": "e66a209a3067d9f580f054065a0673cc34ee15865deba4f84797ee9c102a53b5",
+      "bytes": 9415,
+      "type": "application/javascript+module"
+    },
+    {
+      "name": "motion-r04.mjs",
+      "sha256": "7a12f4c29949b453b537765455663c961d7778d2c527d682d0ddaca04cfe1118",
+      "bytes": 7271,
+      "type": "application/javascript+module"
+    },
+    {
+      "name": "next-slice.mjs",
+      "sha256": "78cc5b76038dcc812877dc02a9103792126e336e5560e8544f82ee974d01cb29",
+      "bytes": 11377,
+      "type": "application/javascript+module"
+    },
+    {
+      "name": "next-worker.mjs",
+      "sha256": "ae5a837e8b60df1d3a0fcbeafd254612e4d7a53206985182d62fc384cd0b8b05",
+      "bytes": 547,
+      "type": "application/javascript+module"
+    },
+    {
+      "name": "orbit-images.mjs",
+      "sha256": "d5f28055b033a67ddbc6707a1d39f56948f47081cbc85f2420f35b154cd170a8",
+      "bytes": 182488,
+      "type": "application/javascript+module"
+    },
+    {
+      "name": "project-data.mjs",
+      "sha256": "9918ad715a16e0e00a11e6eafbdb430f024d3febb6e41118ca26a904d32a3031",
+      "bytes": 1867,
+      "type": "application/javascript+module"
+    },
+    {
+      "name": "proof.mjs",
+      "sha256": "ba69fde68766dfb4ea1bd6a52ccec4c0e4e05504939d3d79dfbfcfce64fc21bb",
+      "bytes": 142824,
+      "type": "application/javascript+module"
+    },
+    {
+      "name": "real-worker.mjs",
+      "sha256": "770c0b727860c7f5e30c9c9a126af211341b5be8e2cd0249181c0725255f7234",
+      "bytes": 1788,
+      "type": "application/javascript+module"
+    },
+    {
+      "name": "round10.mjs",
+      "sha256": "d985be77c4ef0a17a559ea31a4b2768999b4f7bed3295c8b6ed3e73fcd251d1c",
+      "bytes": 9634,
+      "type": "application/javascript+module"
+    },
+    {
+      "name": "story-slice.mjs",
+      "sha256": "deffe661af1ce971090ea659f794f0e9235af0a3388e8221ccd40bb760d25d27",
+      "bytes": 8667,
+      "type": "application/javascript+module"
+    },
+    {
+      "name": "story-worker.mjs",
+      "sha256": "238c91d56c0c4f5ac1865ae7b2f7055339f35973e0e95bdb36453931ce81fa02",
+      "bytes": 521,
+      "type": "application/javascript+module"
+    },
+    {
+      "name": "unslop-r02.mjs",
+      "sha256": "0e06cd7b20a5c4fac400de7b9b973f8dbea8df432ca4c3edd4dcddeac28eaf4f",
+      "bytes": 12430,
+      "type": "application/javascript+module"
+    },
+    {
+      "name": "worker.mjs",
+      "sha256": "fa01b175f2e463e6940566553ce67dcccbfa8964943936e13d69202c3a32d605",
+      "bytes": 536,
+      "type": "application/javascript+module"
+    }
+  ],
+  "limits": "Credential-pattern screening and known public output checked; existing public images carried over; no license certification or new release."
+}
