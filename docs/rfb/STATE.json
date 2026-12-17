@@ -6,9 +6,9 @@
   "phase": "BLOCKED",
   "slice": "S001-activation-and-provenance",
   "baseline_sha": "e1d3865eae8e334eed4a2069043bd58d51d50d0d",
-  "last_commit_sha": "e1d3865eae8e334eed4a2069043bd58d51d50d0d",
+  "last_commit_sha": "72476c8dafd6460cebbc8e6b8db6cd7d58ac0f24",
   "last_verified_sha": null,
-  "revision": 1,
+  "revision": 2,
   "updated_at": "2026-12-17",
   "method": {
     "repository": "CristianoRFB/rfb-method-gpt",
@@ -82,6 +82,11 @@
     {
       "event": "ACTIVATION_PARTIAL",
       "status": "BLOCKED",
+      "date": "2026-12-17"
+    },
+    {
+      "event": "CHECKPOINT_COMMITTED",
+      "sha": "72476c8dafd6460cebbc8e6b8db6cd7d58ac0f24",
       "date": "2026-12-17"
     }
   ]
